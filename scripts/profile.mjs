@@ -97,6 +97,17 @@ export const ossNames = {
   "kislyuk/argcomplete": "argcomplete",
   "bpython/bpython": "bpython",
   "binwiederhier/ntfy": "ntfy",
+  "pymodbus-dev/pymodbus": "pymodbus",
+  "fsspec/s3fs": "s3fs",
+  "hgrecco/pint": "Pint",
+  "gogf/gf": "GoFrame",
+  "oapi-codegen/oapi-codegen": "oapi-codegen",
+  "ogen-go/ogen": "ogen",
+  "mitsuhiko/minijinja": "MiniJinja",
+  "pocoproject/poco": "POCO C++",
+  "CrowCpp/Crow": "Crow",
+  "stephenberry/glaze": "Glaze",
+  "jbangdev/jbang": "JBang",
 };
 
 export const toolbox = [
