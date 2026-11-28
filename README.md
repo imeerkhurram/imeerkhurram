@@ -11,7 +11,7 @@
   <a href="mailto:meerkhurramm@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="38" alt="Email me"></picture></a>
 </p>
 
-I'm a forward-deployed AI engineer. I sit with a business, find the calls and workflows worth automating, then build and deploy the AI agents myself: the prompts, the telephony, the retrieval, and the product around them, tested on real phone calls. Before this, eight years across product, growth and customer operations.
+I'm a forward-deployed AI engineer. I sit with a business, find the calls and workflows worth automating, then build and deploy the AI agents myself: the prompts, the telephony, the retrieval, and the product around them, tested on real phone calls. I also send fixes upstream to the open-source tools I use. Before this, eight years across product, growth and customer operations.
 
 ## Now building
 
@@ -39,6 +39,57 @@ The source is private; the product is live.
 
 </details>
 
+## Open source
+
+<!--OSS:START-->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
+  <img src="assets/oss-light.svg" width="100%" alt="3 pull requests merged into open-source projects with 51k stars between them, 15 more in review. The full list follows as text.">
+</picture>
+
+**Merged**
+
+- **[FreshRSS](https://github.com/FreshRSS/FreshRSS)** <sub>★ 17k</sub>: [Add Hindi (hi) translation](https://github.com/FreshRSS/FreshRSS/pull/9645)
+- **[Glances](https://github.com/nicolargo/glances)** <sub>★ 34k</sub>: [fix(mqtt): keep dotted item keys as one topic level](https://github.com/nicolargo/glances/pull/3882)
+- **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 477</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
+
+<details>
+<summary>In review (15)</summary>
+
+- **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 76k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
+- **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
+- **[MarkText](https://github.com/marktext/marktext)** <sub>★ 64k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
+- **[LosslessCut](https://github.com/mifi/lossless-cut)** <sub>★ 46k</sub>: [Include the start and end of the range when detecting scene changes](https://github.com/mifi/lossless-cut/pull/3253)
+- **[Beszel](https://github.com/henrygd/beszel)** <sub>★ 28k</sub>: [feat(site): make URLs in container and systemd logs clickable](https://github.com/henrygd/beszel/pull/2949)
+- **[PGlite](https://github.com/electric-sql/pglite)** <sub>★ 16k</sub>: [fix(pglite-sync): upgrade the Electric client so shape options accept liveSse](https://github.com/electric-sql/pglite/pull/1252)
+- **[VSCodeVim](https://github.com/VSCodeVim/Vim)** <sub>★ 15k</sub>: [Don't leave a selection after &lt;C-o&gt; with G, gg, H or L](https://github.com/VSCodeVim/Vim/pull/10163)
+- **[Dozzle](https://github.com/amir20/dozzle)** <sub>★ 15k</sub>: [feat(i18n): add Hindi translation](https://github.com/amir20/dozzle/pull/5751)
+- **[OpenWhispr](https://github.com/OpenWhispr/openwhispr)** <sub>★ 12k</sub>: [feat(updater): skip an update version from the sidebar button](https://github.com/OpenWhispr/openwhispr/pull/3481)
+- **[MDN Web Docs](https://github.com/mdn/content)** <sub>★ 11k</sub>: [Optimizing canvas: recommend ImageBitmap for pre-rendered images](https://github.com/mdn/content/pull/46741)
+- **[Feishin](https://github.com/jeffvli/feishin)** <sub>★ 11k</sub>: [fix(api): URL-encode the Navidrome username in the Subsonic credential](https://github.com/jeffvli/feishin/pull/2744)
+- **[Wallos](https://github.com/ellite/Wallos)** <sub>★ 8.9k</sub>: [feat(i18n): add Hindi (hi) translation](https://github.com/ellite/Wallos/pull/1330)
+- **[Dograh](https://github.com/dograh-hq/dograh)** <sub>★ 6.3k</sub>: [fix(greeting): count Chinese and Japanese words in greeting barge-in](https://github.com/dograh-hq/dograh/pull/1019)
+- **[Ant Design Pro](https://github.com/ant-design/pro-components)** <sub>★ 4.9k</sub>: [fix(form): don't call transform for empty fields in onValuesChange](https://github.com/ant-design/pro-components/pull/9805)
+- **[RapidFuzz](https://github.com/rapidfuzz/RapidFuzz)** <sub>★ 4.2k</sub>: [Replace underscores in the pure Python default_process](https://github.com/rapidfuzz/RapidFuzz/pull/521)
+
+</details>
+
+<sub>Pulled from GitHub twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a>.</sub>
+<!--OSS:END-->
+
+## Projects
+
+<p align="center">
+  <a href="https://github.com/imeerkhurram/extensionos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-extensionos-dark.svg"><img src="assets/project-extensionos-light.svg" width="49%" alt="ExtensionOS, a public repo: ten privacy-first Chrome extensions in one monorepo, each tested in a real browser. TypeScript, Manifest V3, Turborepo, Playwright."></picture></a>
+  <a href="https://github.com/imeerkhurram/animation-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-animation-studio-dark.svg"><img src="assets/project-animation-studio-light.svg" width="49%" alt="Animation Studio, a public repo: script and voiceover in, lip-synced 2D animated MP4 out, the same on every run. Python, FastAPI, Next.js, FFmpeg."></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/imeerkhurram/taskido"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-taskido-dark.svg"><img src="assets/project-taskido-light.svg" width="49%" alt="Taskido, a public repo: tasks and reminders you can type or say, with an AI agent, voice and push alerts. Next.js, Supabase, TypeScript, PWA."></picture></a>
+  <a href="https://github.com/imeerkhurram/vaanichat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-vaanichat-dark.svg"><img src="assets/project-vaanichat-light.svg" width="49%" alt="VaaniChat, a public repo: AI chat agent builder with a streaming playground. Next.js, TypeScript, Supabase, OpenRouter."></picture></a>
+</p>
+
+<sub><a href="https://github.com/imeerkhurram/extensionos">ExtensionOS</a> · <a href="https://github.com/imeerkhurram/animation-studio">Animation Studio</a> · <a href="https://github.com/imeerkhurram/taskido">Taskido</a> · <a href="https://github.com/imeerkhurram/vaanichat">VaaniChat</a>. Also live: <a href="https://fitness-tracker-jet-xi.vercel.app">MeerFIT</a>, a personal fitness tracker built as an installable web app.</sub>
+
 ## Activity
 
 <!--ACTIVITY:START-->
@@ -49,15 +100,6 @@ The source is private; the product is live.
 
 <sub>356 contributions in the last 12 months across 45 active days, most recently on 28 Nov 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
-
-## Also built
-
-<p align="center">
-  <a href="https://fitness-tracker-jet-xi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-meerfit-dark.svg"><img src="assets/project-meerfit-light.svg" width="49%" alt="MeerFIT, a live app: personal fitness tracker, built as an installable web app. React, Vite, Supabase, IndexedDB."></picture></a>
-  <a href="https://github.com/imeerkhurram/vaanichat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-vaanichat-dark.svg"><img src="assets/project-vaanichat-light.svg" width="49%" alt="VaaniChat, a public repo: AI chatbot platform with a chat playground. Next.js, TypeScript, Supabase, Tailwind."></picture></a>
-</p>
-
-<sub><a href="https://fitness-tracker-jet-xi.vercel.app">MeerFIT</a>: personal fitness tracker, live as an installable web app. <a href="https://github.com/imeerkhurram/vaanichat">VaaniChat</a>: AI chatbot platform with a chat playground, public repo.</sub>
 
 ## What I work with
 

@@ -39,20 +39,57 @@ export const flagship = {
 
 export const projects = [
   {
-    id: "meerfit",
-    kind: "Live app",
-    name: "MeerFIT",
-    summary: "Personal fitness tracker, built as an installable web app.",
-    stack: ["React", "Vite", "Supabase", "IndexedDB"],
+    id: "extensionos",
+    kind: "Public repo",
+    name: "ExtensionOS",
+    summary: "Ten privacy-first Chrome extensions in one monorepo, each tested in a real browser.",
+    stack: ["TypeScript", "Manifest V3", "Turborepo", "Playwright"],
+  },
+  {
+    id: "animation-studio",
+    kind: "Public repo",
+    name: "Animation Studio",
+    summary: "Script and voiceover in, lip-synced 2D animated MP4 out, the same on every run.",
+    stack: ["Python", "FastAPI", "Next.js", "FFmpeg"],
+  },
+  {
+    id: "taskido",
+    kind: "Public repo",
+    name: "Taskido",
+    summary: "Tasks and reminders you can type or say, with an AI agent, voice and push alerts.",
+    stack: ["Next.js", "Supabase", "TypeScript", "PWA"],
   },
   {
     id: "vaanichat",
     kind: "Public repo",
     name: "VaaniChat",
-    summary: "AI chatbot platform with a chat playground.",
-    stack: ["Next.js", "TypeScript", "Supabase", "Tailwind"],
+    summary: "AI chat agent builder with a streaming playground.",
+    stack: ["Next.js", "TypeScript", "Supabase", "OpenRouter"],
   },
 ];
+
+// How each upstream project is named on the open-source card. Anything missing
+// falls back to its repository name.
+export const ossNames = {
+  "nicolargo/glances": "Glances",
+  "FreshRSS/FreshRSS": "FreshRSS",
+  "obsidianmd/obsidian-translations": "Obsidian",
+  "remotion-dev/remotion": "Remotion",
+  "mdn/content": "MDN Web Docs",
+  "VSCodeVim/Vim": "VSCodeVim",
+  "ant-design/pro-components": "Ant Design Pro",
+  "mifi/lossless-cut": "LosslessCut",
+  "electric-sql/pglite": "PGlite",
+  "Mintplex-Labs/anything-llm": "AnythingLLM",
+  "henrygd/beszel": "Beszel",
+  "marktext/marktext": "MarkText",
+  "dograh-hq/dograh": "Dograh",
+  "OpenWhispr/openwhispr": "OpenWhispr",
+  "jeffvli/feishin": "Feishin",
+  "rapidfuzz/RapidFuzz": "RapidFuzz",
+  "amir20/dozzle": "Dozzle",
+  "ellite/Wallos": "Wallos",
+};
 
 export const toolbox = [
   ["Voice AI", ["LiveKit", "SIP trunking", "Gemini Live", "OpenAI Realtime", "Amazon Nova Sonic", "Deepgram", "Sarvam", "Knowledge-base retrieval"]],
