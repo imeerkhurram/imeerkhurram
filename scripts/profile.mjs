@@ -89,6 +89,14 @@ export const ossNames = {
   "rapidfuzz/RapidFuzz": "RapidFuzz",
   "amir20/dozzle": "Dozzle",
   "ellite/Wallos": "Wallos",
+  "AssemblyAI/assemblyai-python-sdk": "AssemblyAI SDK",
+  "pmndrs/react-spring": "react-spring",
+  "nolimits4web/swiper": "Swiper",
+  "neuml/txtai": "txtai",
+  "wallabag/wallabag": "wallabag",
+  "kislyuk/argcomplete": "argcomplete",
+  "bpython/bpython": "bpython",
+  "binwiederhier/ntfy": "ntfy",
 };
 
 export const toolbox = [
