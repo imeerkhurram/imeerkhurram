@@ -44,17 +44,18 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="3 pull requests merged into open-source projects with 51k stars between them, 15 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="4 pull requests merged into open-source projects with 55k stars between them, 16 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[RapidFuzz](https://github.com/rapidfuzz/RapidFuzz)** <sub>★ 4.2k</sub>: [Replace underscores in the pure Python default_process](https://github.com/rapidfuzz/RapidFuzz/pull/521)
 - **[FreshRSS](https://github.com/FreshRSS/FreshRSS)** <sub>★ 17k</sub>: [Add Hindi (hi) translation](https://github.com/FreshRSS/FreshRSS/pull/9645)
 - **[Glances](https://github.com/nicolargo/glances)** <sub>★ 34k</sub>: [fix(mqtt): keep dotted item keys as one topic level](https://github.com/nicolargo/glances/pull/3882)
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 477</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (15)</summary>
+<summary>In review (16)</summary>
 
 - **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 76k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
@@ -70,7 +71,8 @@ The source is private; the product is live.
 - **[Wallos](https://github.com/ellite/Wallos)** <sub>★ 8.9k</sub>: [feat(i18n): add Hindi (hi) translation](https://github.com/ellite/Wallos/pull/1330)
 - **[Dograh](https://github.com/dograh-hq/dograh)** <sub>★ 6.3k</sub>: [fix(greeting): count Chinese and Japanese words in greeting barge-in](https://github.com/dograh-hq/dograh/pull/1019)
 - **[Ant Design Pro](https://github.com/ant-design/pro-components)** <sub>★ 4.9k</sub>: [fix(form): don't call transform for empty fields in onValuesChange](https://github.com/ant-design/pro-components/pull/9805)
-- **[RapidFuzz](https://github.com/rapidfuzz/RapidFuzz)** <sub>★ 4.2k</sub>: [Replace underscores in the pure Python default_process](https://github.com/rapidfuzz/RapidFuzz/pull/521)
+- **[AssemblyAI SDK](https://github.com/AssemblyAI/assemblyai-python-sdk)** <sub>★ 212</sub>: [fix(tts): refuse encoding=mp3 when a TTS session is built](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/328)
+- **[AssemblyAI SDK](https://github.com/AssemblyAI/assemblyai-python-sdk)** <sub>★ 212</sub>: [fix(dictation): size the open_live worker pool for I/O, not CPU count](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/327)
 
 </details>
 
@@ -95,10 +97,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="361 contributions in the last 12 months across 45 active days, most recently on 28 Nov 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="366 contributions in the last 12 months across 45 active days, most recently on 28 Nov 2026.">
 </picture>
 
-<sub>361 contributions in the last 12 months across 45 active days, most recently on 28 Nov 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>366 contributions in the last 12 months across 45 active days, most recently on 28 Nov 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
