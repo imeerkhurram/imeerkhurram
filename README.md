@@ -44,7 +44,7 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="4 pull requests merged into open-source projects with 55k stars between them, 16 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="4 pull requests merged into open-source projects with 55k stars between them, 25 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
@@ -55,22 +55,31 @@ The source is private; the product is live.
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 477</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (16)</summary>
+<summary>In review (25)</summary>
 
 - **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 76k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
 - **[MarkText](https://github.com/marktext/marktext)** <sub>★ 64k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
-- **[LosslessCut](https://github.com/mifi/lossless-cut)** <sub>★ 46k</sub>: [Include the start and end of the range when detecting scene changes](https://github.com/mifi/lossless-cut/pull/3253)
+- **[LosslessCut](https://github.com/mifi/lossless-cut)** <sub>★ 47k</sub>: [Include the start and end of the range when detecting scene changes](https://github.com/mifi/lossless-cut/pull/3253)
+- **[Swiper](https://github.com/nolimits4web/swiper)** <sub>★ 42k</sub>: [fix(grid): leave hidden slides out of the grid layout](https://github.com/nolimits4web/swiper/pull/8277)
+- **[react-spring](https://github.com/pmndrs/react-spring)** <sub>★ 29k</sub>: [fix(three): accept array springs on vector and euler props](https://github.com/pmndrs/react-spring/pull/2688)
 - **[Beszel](https://github.com/henrygd/beszel)** <sub>★ 28k</sub>: [feat(site): make URLs in container and systemd logs clickable](https://github.com/henrygd/beszel/pull/2949)
 - **[PGlite](https://github.com/electric-sql/pglite)** <sub>★ 16k</sub>: [fix(pglite-sync): upgrade the Electric client so shape options accept liveSse](https://github.com/electric-sql/pglite/pull/1252)
 - **[VSCodeVim](https://github.com/VSCodeVim/Vim)** <sub>★ 15k</sub>: [Don't leave a selection after &lt;C-o&gt; with G, gg, H or L](https://github.com/VSCodeVim/Vim/pull/10163)
 - **[Dozzle](https://github.com/amir20/dozzle)** <sub>★ 15k</sub>: [feat(i18n): add Hindi translation](https://github.com/amir20/dozzle/pull/5751)
+- **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Reject an empty search string in the edit tool](https://github.com/neuml/txtai/pull/1721)
+- **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Accept max_tokens in the OpenAI-compatible chat completions endpoint](https://github.com/neuml/txtai/pull/1720)
+- **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Skip LiteLLM stream chunks without choices](https://github.com/neuml/txtai/pull/1719)
+- **[wallabag](https://github.com/wallabag/wallabag)** <sub>★ 13k</sub>: [Remove invalid UTF-8 characters from imported titles](https://github.com/wallabag/wallabag/pull/9279)
 - **[OpenWhispr](https://github.com/OpenWhispr/openwhispr)** <sub>★ 12k</sub>: [feat(updater): skip an update version from the sidebar button](https://github.com/OpenWhispr/openwhispr/pull/3481)
 - **[MDN Web Docs](https://github.com/mdn/content)** <sub>★ 11k</sub>: [Optimizing canvas: recommend ImageBitmap for pre-rendered images](https://github.com/mdn/content/pull/46741)
 - **[Feishin](https://github.com/jeffvli/feishin)** <sub>★ 11k</sub>: [fix(api): URL-encode the Navidrome username in the Subsonic credential](https://github.com/jeffvli/feishin/pull/2744)
 - **[Wallos](https://github.com/ellite/Wallos)** <sub>★ 8.9k</sub>: [feat(i18n): add Hindi (hi) translation](https://github.com/ellite/Wallos/pull/1330)
 - **[Dograh](https://github.com/dograh-hq/dograh)** <sub>★ 6.3k</sub>: [fix(greeting): count Chinese and Japanese words in greeting barge-in](https://github.com/dograh-hq/dograh/pull/1019)
 - **[Ant Design Pro](https://github.com/ant-design/pro-components)** <sub>★ 4.9k</sub>: [fix(form): don't call transform for empty fields in onValuesChange](https://github.com/ant-design/pro-components/pull/9805)
+- **[pymodbus](https://github.com/pymodbus-dev/pymodbus)** <sub>★ 2.8k</sub>: [Limit the tcp/tls server to 10 simultaneous connections](https://github.com/pymodbus-dev/pymodbus/pull/3107)
+- **[bpython](https://github.com/bpython/bpython)** <sub>★ 2.8k</sub>: [Don't crash when printing text the terminal cannot encode](https://github.com/bpython/bpython/pull/1064)
+- **[argcomplete](https://github.com/kislyuk/argcomplete)** <sub>★ 1.6k</sub>: [Complete only the first open positional when later positionals are optional](https://github.com/kislyuk/argcomplete/pull/595)
 - **[AssemblyAI SDK](https://github.com/AssemblyAI/assemblyai-python-sdk)** <sub>★ 212</sub>: [fix(tts): refuse encoding=mp3 when a TTS session is built](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/328)
 - **[AssemblyAI SDK](https://github.com/AssemblyAI/assemblyai-python-sdk)** <sub>★ 212</sub>: [fix(dictation): size the open_live worker pool for I/O, not CPU count](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/327)
 
@@ -97,10 +106,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="366 contributions in the last 12 months across 45 active days, most recently on 28 Nov 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="384 contributions in the last 12 months across 45 active days, most recently on 28 Nov 2026.">
 </picture>
 
-<sub>366 contributions in the last 12 months across 45 active days, most recently on 28 Nov 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>384 contributions in the last 12 months across 45 active days, most recently on 28 Nov 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
