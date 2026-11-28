@@ -3,9 +3,9 @@
 
 export const person = {
   name: "Meer Khurram",
-  role: "AI agent product manager",
+  role: "Forward-deployed AI engineer",
   tagline: "I build and deploy voice AI agents hands-on.",
-  focus: ["Voice AI", "Prompt engineering", "0-to-1 products"],
+  focus: ["Voice AI agents", "RAG", "Production deploys"],
   location: "Hyderabad, India",
 };
 

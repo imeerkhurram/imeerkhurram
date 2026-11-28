@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Meer Khurram, AI agent product manager. I build and deploy voice AI agents hands-on. Voice AI, prompt engineering, 0-to-1 products. Hyderabad, India.">
+  <img src="assets/hero-light.svg" width="100%" alt="Meer Khurram, forward-deployed AI engineer. I build and deploy voice AI agents hands-on. Voice AI agents, RAG, production deploys. Hyderabad, India.">
 </picture>
 
 <p align="center">
@@ -11,7 +11,7 @@
   <a href="mailto:meerkhurramm@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="38" alt="Email me"></picture></a>
 </p>
 
-I'm an AI product manager who builds and deploys AI agents hands-on: I write the prompts, test them on real phone calls, and ship the product around them. Eight years across product, growth and customer operations, including Uber.
+I'm a forward-deployed AI engineer. I sit with a business, find the calls and workflows worth automating, then build and deploy the AI agents myself: the prompts, the telephony, the retrieval, and the product around them, tested on real phone calls. Before this, eight years across product, growth and customer operations.
 
 ## Now building
 
