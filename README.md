@@ -44,18 +44,22 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="4 pull requests merged into open-source projects with 55k stars between them, 36 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="8 pull requests merged into open-source projects with 86k stars between them, 33 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[wallabag](https://github.com/wallabag/wallabag)** <sub>★ 13k</sub>: [Remove invalid UTF-8 characters from imported titles](https://github.com/wallabag/wallabag/pull/9279)
+- **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.8k</sub>: [Accept a string as the width of the indent filter](https://github.com/mitsuhiko/minijinja/pull/1044)
+- **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.8k</sub>: [Keep ~ unescaped in the urlencode filter](https://github.com/mitsuhiko/minijinja/pull/1043)
+- **[Dozzle](https://github.com/amir20/dozzle)** <sub>★ 15k</sub>: [feat(i18n): add Hindi translation](https://github.com/amir20/dozzle/pull/5751)
 - **[RapidFuzz](https://github.com/rapidfuzz/RapidFuzz)** <sub>★ 4.2k</sub>: [Replace underscores in the pure Python default_process](https://github.com/rapidfuzz/RapidFuzz/pull/521)
 - **[FreshRSS](https://github.com/FreshRSS/FreshRSS)** <sub>★ 17k</sub>: [Add Hindi (hi) translation](https://github.com/FreshRSS/FreshRSS/pull/9645)
 - **[Glances](https://github.com/nicolargo/glances)** <sub>★ 34k</sub>: [fix(mqtt): keep dotted item keys as one topic level](https://github.com/nicolargo/glances/pull/3882)
-- **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 477</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
+- **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 476</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (36)</summary>
+<summary>In review (33)</summary>
 
 - **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 76k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
@@ -66,12 +70,10 @@ The source is private; the product is live.
 - **[Beszel](https://github.com/henrygd/beszel)** <sub>★ 28k</sub>: [feat(site): make URLs in container and systemd logs clickable](https://github.com/henrygd/beszel/pull/2949)
 - **[PGlite](https://github.com/electric-sql/pglite)** <sub>★ 16k</sub>: [fix(pglite-sync): upgrade the Electric client so shape options accept liveSse](https://github.com/electric-sql/pglite/pull/1252)
 - **[VSCodeVim](https://github.com/VSCodeVim/Vim)** <sub>★ 15k</sub>: [Don't leave a selection after &lt;C-o&gt; with G, gg, H or L](https://github.com/VSCodeVim/Vim/pull/10163)
-- **[Dozzle](https://github.com/amir20/dozzle)** <sub>★ 15k</sub>: [feat(i18n): add Hindi translation](https://github.com/amir20/dozzle/pull/5751)
 - **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Reject an empty search string in the edit tool](https://github.com/neuml/txtai/pull/1721)
 - **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Accept max_tokens in the OpenAI-compatible chat completions endpoint](https://github.com/neuml/txtai/pull/1720)
 - **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Skip LiteLLM stream chunks without choices](https://github.com/neuml/txtai/pull/1719)
 - **[GoFrame](https://github.com/gogf/gf)** <sub>★ 13k</sub>: [fix(os/gcache): lock the value function of GetOrSetFuncLock per key](https://github.com/gogf/gf/pull/5061)
-- **[wallabag](https://github.com/wallabag/wallabag)** <sub>★ 13k</sub>: [Remove invalid UTF-8 characters from imported titles](https://github.com/wallabag/wallabag/pull/9279)
 - **[OpenWhispr](https://github.com/OpenWhispr/openwhispr)** <sub>★ 12k</sub>: [feat(updater): skip an update version from the sidebar button](https://github.com/OpenWhispr/openwhispr/pull/3481)
 - **[MDN Web Docs](https://github.com/mdn/content)** <sub>★ 11k</sub>: [Optimizing canvas: recommend ImageBitmap for pre-rendered images](https://github.com/mdn/content/pull/46741)
 - **[Feishin](https://github.com/jeffvli/feishin)** <sub>★ 11k</sub>: [fix(api): URL-encode the Navidrome username in the Subsonic credential](https://github.com/jeffvli/feishin/pull/2744)
@@ -82,8 +84,7 @@ The source is private; the product is live.
 - **[Crow](https://github.com/CrowCpp/Crow)** <sub>★ 5k</sub>: [keep the completion handler alive while response::end() calls it](https://github.com/CrowCpp/Crow/pull/1318)
 - **[Ant Design Pro](https://github.com/ant-design/pro-components)** <sub>★ 4.9k</sub>: [fix(form): don't call transform for empty fields in onValuesChange](https://github.com/ant-design/pro-components/pull/9805)
 - **[Glaze](https://github.com/stephenberry/glaze)** <sub>★ 3.1k</sub>: [Read empty NDJSON from a default constructed string_view as no records](https://github.com/stephenberry/glaze/pull/3192)
-- **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.8k</sub>: [Accept a string as the width of the indent filter](https://github.com/mitsuhiko/minijinja/pull/1044)
-- **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.8k</sub>: [Keep ~ unescaped in the urlencode filter](https://github.com/mitsuhiko/minijinja/pull/1043)
+- **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.8k</sub>: [Accept positional arguments in sort, dictsort, unique, min and max](https://github.com/mitsuhiko/minijinja/pull/1045)
 - **[Pint](https://github.com/hgrecco/pint)** <sub>★ 2.8k</sub>: [Treat `^` followed by a width as centre alignment in quantity format specs](https://github.com/hgrecco/pint/pull/2591)
 - **[pymodbus](https://github.com/pymodbus-dev/pymodbus)** <sub>★ 2.8k</sub>: [Limit the tcp/tls server to 10 simultaneous connections](https://github.com/pymodbus-dev/pymodbus/pull/3107)
 - **[bpython](https://github.com/bpython/bpython)** <sub>★ 2.8k</sub>: [Don't crash when printing text the terminal cannot encode](https://github.com/bpython/bpython/pull/1064)
@@ -117,10 +118,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="500 contributions in the last 12 months across 45 active days, most recently on 28 Nov 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="514 contributions in the last 12 months across 46 active days, most recently on 29 Nov 2026.">
 </picture>
 
-<sub>500 contributions in the last 12 months across 45 active days, most recently on 28 Nov 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>514 contributions in the last 12 months across 46 active days, most recently on 29 Nov 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
