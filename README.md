@@ -44,11 +44,17 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="8 pull requests merged into open-source projects with 86k stars between them, 33 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="14 pull requests merged into open-source projects with 111k stars between them, 27 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Reject an empty search string in the edit tool](https://github.com/neuml/txtai/pull/1721)
+- **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Accept max_tokens in the OpenAI-compatible chat completions endpoint](https://github.com/neuml/txtai/pull/1720)
+- **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Skip LiteLLM stream chunks without choices](https://github.com/neuml/txtai/pull/1719)
+- **[Wallos](https://github.com/ellite/Wallos)** <sub>★ 8.9k</sub>: [feat(i18n): add Hindi (hi) translation](https://github.com/ellite/Wallos/pull/1330)
+- **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.8k</sub>: [Accept positional arguments in sort, dictsort, unique, min and max](https://github.com/mitsuhiko/minijinja/pull/1045)
+- **[ogen](https://github.com/ogen-go/ogen)** <sub>★ 2.2k</sub>: [fix(gen): handle null in optional nullable objects without properties](https://github.com/ogen-go/ogen/pull/1810)
 - **[wallabag](https://github.com/wallabag/wallabag)** <sub>★ 13k</sub>: [Remove invalid UTF-8 characters from imported titles](https://github.com/wallabag/wallabag/pull/9279)
 - **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.8k</sub>: [Accept a string as the width of the indent filter](https://github.com/mitsuhiko/minijinja/pull/1044)
 - **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.8k</sub>: [Keep ~ unescaped in the urlencode filter](https://github.com/mitsuhiko/minijinja/pull/1043)
@@ -59,36 +65,30 @@ The source is private; the product is live.
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 476</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (33)</summary>
+<summary>In review (27)</summary>
 
-- **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 76k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
+- **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 77k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
-- **[MarkText](https://github.com/marktext/marktext)** <sub>★ 64k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
+- **[MarkText](https://github.com/marktext/marktext)** <sub>★ 65k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
 - **[LosslessCut](https://github.com/mifi/lossless-cut)** <sub>★ 47k</sub>: [Include the start and end of the range when detecting scene changes](https://github.com/mifi/lossless-cut/pull/3253)
 - **[Swiper](https://github.com/nolimits4web/swiper)** <sub>★ 42k</sub>: [fix(grid): leave hidden slides out of the grid layout](https://github.com/nolimits4web/swiper/pull/8277)
 - **[react-spring](https://github.com/pmndrs/react-spring)** <sub>★ 29k</sub>: [fix(three): accept array springs on vector and euler props](https://github.com/pmndrs/react-spring/pull/2688)
 - **[Beszel](https://github.com/henrygd/beszel)** <sub>★ 28k</sub>: [feat(site): make URLs in container and systemd logs clickable](https://github.com/henrygd/beszel/pull/2949)
 - **[PGlite](https://github.com/electric-sql/pglite)** <sub>★ 16k</sub>: [fix(pglite-sync): upgrade the Electric client so shape options accept liveSse](https://github.com/electric-sql/pglite/pull/1252)
 - **[VSCodeVim](https://github.com/VSCodeVim/Vim)** <sub>★ 15k</sub>: [Don't leave a selection after &lt;C-o&gt; with G, gg, H or L](https://github.com/VSCodeVim/Vim/pull/10163)
-- **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Reject an empty search string in the edit tool](https://github.com/neuml/txtai/pull/1721)
-- **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Accept max_tokens in the OpenAI-compatible chat completions endpoint](https://github.com/neuml/txtai/pull/1720)
-- **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Skip LiteLLM stream chunks without choices](https://github.com/neuml/txtai/pull/1719)
 - **[GoFrame](https://github.com/gogf/gf)** <sub>★ 13k</sub>: [fix(os/gcache): lock the value function of GetOrSetFuncLock per key](https://github.com/gogf/gf/pull/5061)
 - **[OpenWhispr](https://github.com/OpenWhispr/openwhispr)** <sub>★ 12k</sub>: [feat(updater): skip an update version from the sidebar button](https://github.com/OpenWhispr/openwhispr/pull/3481)
 - **[MDN Web Docs](https://github.com/mdn/content)** <sub>★ 11k</sub>: [Optimizing canvas: recommend ImageBitmap for pre-rendered images](https://github.com/mdn/content/pull/46741)
 - **[Feishin](https://github.com/jeffvli/feishin)** <sub>★ 11k</sub>: [fix(api): URL-encode the Navidrome username in the Subsonic credential](https://github.com/jeffvli/feishin/pull/2744)
 - **[POCO C++](https://github.com/pocoproject/poco)** <sub>★ 9.5k</sub>: [fix(Net): Socket::select() rejects closed sockets with poll(); HTTP read() rejects what write() rejects](https://github.com/pocoproject/poco/pull/5789)
-- **[Wallos](https://github.com/ellite/Wallos)** <sub>★ 8.9k</sub>: [feat(i18n): add Hindi (hi) translation](https://github.com/ellite/Wallos/pull/1330)
 - **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** <sub>★ 8.7k</sub>: [fix: prune unused components that refer to themselves or to each other](https://github.com/oapi-codegen/oapi-codegen/pull/2701)
 - **[Dograh](https://github.com/dograh-hq/dograh)** <sub>★ 6.3k</sub>: [fix(greeting): count Chinese and Japanese words in greeting barge-in](https://github.com/dograh-hq/dograh/pull/1019)
 - **[Crow](https://github.com/CrowCpp/Crow)** <sub>★ 5k</sub>: [keep the completion handler alive while response::end() calls it](https://github.com/CrowCpp/Crow/pull/1318)
 - **[Ant Design Pro](https://github.com/ant-design/pro-components)** <sub>★ 4.9k</sub>: [fix(form): don't call transform for empty fields in onValuesChange](https://github.com/ant-design/pro-components/pull/9805)
 - **[Glaze](https://github.com/stephenberry/glaze)** <sub>★ 3.1k</sub>: [Read empty NDJSON from a default constructed string_view as no records](https://github.com/stephenberry/glaze/pull/3192)
-- **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.8k</sub>: [Accept positional arguments in sort, dictsort, unique, min and max](https://github.com/mitsuhiko/minijinja/pull/1045)
 - **[Pint](https://github.com/hgrecco/pint)** <sub>★ 2.8k</sub>: [Treat `^` followed by a width as centre alignment in quantity format specs](https://github.com/hgrecco/pint/pull/2591)
-- **[pymodbus](https://github.com/pymodbus-dev/pymodbus)** <sub>★ 2.8k</sub>: [Limit the tcp/tls server to 10 simultaneous connections](https://github.com/pymodbus-dev/pymodbus/pull/3107)
+- **[pymodbus](https://github.com/pymodbus-dev/pymodbus)** <sub>★ 2.8k</sub>: [Add max_connections to the tcp/tls server](https://github.com/pymodbus-dev/pymodbus/pull/3107)
 - **[bpython](https://github.com/bpython/bpython)** <sub>★ 2.8k</sub>: [Don't crash when printing text the terminal cannot encode](https://github.com/bpython/bpython/pull/1064)
-- **[ogen](https://github.com/ogen-go/ogen)** <sub>★ 2.2k</sub>: [fix(gen): handle null in optional nullable objects without properties](https://github.com/ogen-go/ogen/pull/1810)
 - **[JBang](https://github.com/jbangdev/jbang)** <sub>★ 1.9k</sub>: [fix: report JSON errors in a catalog instead of "Unable to download catalog ... via null"](https://github.com/jbangdev/jbang/pull/2769)
 - **[JBang](https://github.com/jbangdev/jbang)** <sub>★ 1.9k</sub>: [fix: stop //SOURCES that point back to a file through .. from recursing forever](https://github.com/jbangdev/jbang/pull/2768)
 - **[s3fs](https://github.com/fsspec/s3fs)** <sub>★ 1k</sub>: [Recognize expired reads by the S3 error code](https://github.com/fsspec/s3fs/pull/1099)
@@ -118,10 +118,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="514 contributions in the last 12 months across 46 active days, most recently on 29 Nov 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="521 contributions in the last 12 months across 46 active days, most recently on 29 Nov 2026.">
 </picture>
 
-<sub>514 contributions in the last 12 months across 46 active days, most recently on 29 Nov 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>521 contributions in the last 12 months across 46 active days, most recently on 29 Nov 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
