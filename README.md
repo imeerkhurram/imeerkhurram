@@ -44,11 +44,14 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="28 pull requests merged into open-source projects with 421k stars between them, 40 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="31 pull requests merged into open-source projects with 631k stars between them, 37 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[Bat](https://github.com/sharkdp/bat)** <sub>★ 62k</sub>: [Respect NO_COLOR in --help and the binary content warning](https://github.com/sharkdp/bat/pull/4182)
+- **[Leaflet](https://github.com/Leaflet/Leaflet)** <sub>★ 46k</sub>: [Keep group tooltips in sync with layers added and removed later](https://github.com/Leaflet/Leaflet/pull/10636)
+- **[Localsend](https://github.com/localsend/localsend)** <sub>★ 102k</sub>: [fix(cli): remove the file of an upload that did not complete](https://github.com/localsend/localsend/pull/3801)
 - **[V2rayN](https://github.com/2dust/v2rayN)** <sub>★ 122k</sub>: [fix(fmt): read the encryption parameter of VMess share links](https://github.com/2dust/v2rayN/pull/10747)
 - **[Ant Design Pro](https://github.com/ant-design/pro-components)** <sub>★ 4.9k</sub>: [fix(form): don't call transform for empty fields in onValuesChange](https://github.com/ant-design/pro-components/pull/9805)
 - **[Croc](https://github.com/schollz/croc)** <sub>★ 41k</sub>: [fix: name the --zip archive after the folder when sending . or ..](https://github.com/schollz/croc/pull/1480)
@@ -79,19 +82,16 @@ The source is private; the product is live.
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 477</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (40)</summary>
+<summary>In review (37)</summary>
 
 - **[Hello-algo](https://github.com/krahets/hello-algo)** <sub>★ 133k</sub>: [fix: take the XOR hash modulo the prime instead of masking with it](https://github.com/krahets/hello-algo/pull/2057)
-- **[Localsend](https://github.com/localsend/localsend)** <sub>★ 102k</sub>: [fix(cli): remove the file of an upload that did not complete](https://github.com/localsend/localsend/pull/3801)
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
 - **[MarkText](https://github.com/marktext/marktext)** <sub>★ 65k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
 - **[Socket.io](https://github.com/socketio/socket.io)** <sub>★ 63k</sub>: [fix(adapter): do not retain unused namespaces with connection state recovery](https://github.com/socketio/socket.io/pull/5653)
-- **[Bat](https://github.com/sharkdp/bat)** <sub>★ 62k</sub>: [Respect NO_COLOR in --help and the binary content warning](https://github.com/sharkdp/bat/pull/4182)
 - **[Jadx](https://github.com/skylot/jadx)** <sub>★ 52k</sub>: [fix(core): keep long type of a constant in shifts and constant arithmetic](https://github.com/skylot/jadx/pull/3114)
 - **[Htmx](https://github.com/bigskysoftware/htmx)** <sub>★ 50k</sub>: [fix: save empty and unchecked form state in hx-history-cache](https://github.com/bigskysoftware/htmx/pull/4246)
 - **[LosslessCut](https://github.com/mifi/lossless-cut)** <sub>★ 47k</sub>: [Include the start and end of the range when detecting scene changes](https://github.com/mifi/lossless-cut/pull/3253)
 - **[Reactive-resume](https://github.com/reactive-resume/reactive-resume)** <sub>★ 46k</sub>: [fix(resume): keep angle brackets in the text of Markdown lists and links](https://github.com/reactive-resume/reactive-resume/pull/4028)
-- **[Leaflet](https://github.com/Leaflet/Leaflet)** <sub>★ 46k</sub>: [Keep group tooltips in sync with layers added and removed later](https://github.com/Leaflet/Leaflet/pull/10636)
 - **[Pyenv](https://github.com/pyenv/pyenv)** <sub>★ 45k</sub>: [pyenv-uninstall: refuse version names that would remove all versions](https://github.com/pyenv/pyenv/pull/3666)
 - **[Swiper](https://github.com/nolimits4web/swiper)** <sub>★ 42k</sub>: [fix(grid): leave hidden slides out of the grid layout](https://github.com/nolimits4web/swiper/pull/8277)
 - **[Shellcheck](https://github.com/koalaman/shellcheck)** <sub>★ 40k</sub>: [fix(SC2183): count printf formats that have a width or precision](https://github.com/koalaman/shellcheck/pull/3652)
@@ -145,10 +145,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="589 contributions in the last 12 months across 49 active days, most recently on 2 Dec 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="593 contributions in the last 12 months across 49 active days, most recently on 2 Dec 2026.">
 </picture>
 
-<sub>589 contributions in the last 12 months across 49 active days, most recently on 2 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>593 contributions in the last 12 months across 49 active days, most recently on 2 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
