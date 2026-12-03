@@ -44,11 +44,16 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="31 pull requests merged into open-source projects with 631k stars between them, 37 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="36 pull requests merged into open-source projects with 695k stars between them, 32 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[POCO C++](https://github.com/pocoproject/poco)** <sub>★ 9.5k</sub>: [fix(Net): Socket::select() rejects closed sockets with poll(); HTTP read() rejects what write() rejects](https://github.com/pocoproject/poco/pull/5789)
+- **[Components-js](https://github.com/livekit/components-js)** <sub>★ 481</sub>: [fix(core): match standard participants by kind](https://github.com/livekit/components-js/pull/1531)
+- **[Dograh](https://github.com/dograh-hq/dograh)** <sub>★ 6.3k</sub>: [fix(greeting): count Chinese and Japanese words in greeting barge-in](https://github.com/dograh-hq/dograh/pull/1019)
+- **[Pyenv](https://github.com/pyenv/pyenv)** <sub>★ 45k</sub>: [uninstall: reject invalid version names that would match the version dir or its ancestor](https://github.com/pyenv/pyenv/pull/3666)
+- **[bpython](https://github.com/bpython/bpython)** <sub>★ 2.8k</sub>: [Don't crash when printing text the terminal cannot encode](https://github.com/bpython/bpython/pull/1064)
 - **[Bat](https://github.com/sharkdp/bat)** <sub>★ 62k</sub>: [Respect NO_COLOR in --help and the binary content warning](https://github.com/sharkdp/bat/pull/4182)
 - **[Leaflet](https://github.com/Leaflet/Leaflet)** <sub>★ 46k</sub>: [Keep group tooltips in sync with layers added and removed later](https://github.com/Leaflet/Leaflet/pull/10636)
 - **[Localsend](https://github.com/localsend/localsend)** <sub>★ 102k</sub>: [fix(cli): remove the file of an upload that did not complete](https://github.com/localsend/localsend/pull/3801)
@@ -59,7 +64,7 @@ The source is private; the product is live.
 - **[Fun-ASR](https://github.com/QwenAudio/Fun-ASR)** <sub>★ 1.6k</sub>: [fix(client): pick the channel before resampling stereo files](https://github.com/QwenAudio/Fun-ASR/pull/181)
 - **[pymodbus](https://github.com/pymodbus-dev/pymodbus)** <sub>★ 2.8k</sub>: [Add max_connections to the tcp/tls/udp server](https://github.com/pymodbus-dev/pymodbus/pull/3107)
 - **[FluidAudio](https://github.com/FluidInference/FluidAudio)** <sub>★ 3.4k</sub>: [fix(tts/supertonic3): don't split numbers at their commas](https://github.com/FluidInference/FluidAudio/pull/1219)
-- **[Rustpbx](https://github.com/restsend/rustpbx)** <sub>★ 869</sub>: [fix(media): skip the RIFF pad byte after odd-sized WAV chunks](https://github.com/restsend/rustpbx/pull/315)
+- **[Rustpbx](https://github.com/restsend/rustpbx)** <sub>★ 870</sub>: [fix(media): skip the RIFF pad byte after odd-sized WAV chunks](https://github.com/restsend/rustpbx/pull/315)
 - **[Audio.cpp](https://github.com/0xShug0/audio.cpp)** <sub>★ 4.6k</sub>: [text: count characters, not bytes, when wrapping subtitle lines](https://github.com/0xShug0/audio.cpp/pull/1472)
 - **[Edge-tts](https://github.com/rany2/edge-tts)** <sub>★ 13k</sub>: [fix: keep a custom connector open between requests](https://github.com/rany2/edge-tts/pull/532)
 - **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 77k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
@@ -82,7 +87,7 @@ The source is private; the product is live.
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 477</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (37)</summary>
+<summary>In review (32)</summary>
 
 - **[Hello-algo](https://github.com/krahets/hello-algo)** <sub>★ 133k</sub>: [fix: take the XOR hash modulo the prime instead of masking with it](https://github.com/krahets/hello-algo/pull/2057)
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
@@ -92,32 +97,27 @@ The source is private; the product is live.
 - **[Htmx](https://github.com/bigskysoftware/htmx)** <sub>★ 50k</sub>: [fix: save empty and unchecked form state in hx-history-cache](https://github.com/bigskysoftware/htmx/pull/4246)
 - **[LosslessCut](https://github.com/mifi/lossless-cut)** <sub>★ 47k</sub>: [Include the start and end of the range when detecting scene changes](https://github.com/mifi/lossless-cut/pull/3253)
 - **[Reactive-resume](https://github.com/reactive-resume/reactive-resume)** <sub>★ 46k</sub>: [fix(resume): keep angle brackets in the text of Markdown lists and links](https://github.com/reactive-resume/reactive-resume/pull/4028)
-- **[Pyenv](https://github.com/pyenv/pyenv)** <sub>★ 45k</sub>: [pyenv-uninstall: refuse version names that would remove all versions](https://github.com/pyenv/pyenv/pull/3666)
 - **[Swiper](https://github.com/nolimits4web/swiper)** <sub>★ 42k</sub>: [fix(grid): leave hidden slides out of the grid layout](https://github.com/nolimits4web/swiper/pull/8277)
 - **[Shellcheck](https://github.com/koalaman/shellcheck)** <sub>★ 40k</sub>: [fix(SC2183): count printf formats that have a width or precision](https://github.com/koalaman/shellcheck/pull/3652)
 - **[react-spring](https://github.com/pmndrs/react-spring)** <sub>★ 29k</sub>: [fix(three): accept array springs on vector and euler props](https://github.com/pmndrs/react-spring/pull/2688)
 - **[Beszel](https://github.com/henrygd/beszel)** <sub>★ 28k</sub>: [feat(site): make URLs in container and systemd logs clickable](https://github.com/henrygd/beszel/pull/2949)
-- **[Livekit](https://github.com/livekit/livekit)** <sub>★ 22k</sub>: [whip: send error responses as JSON](https://github.com/livekit/livekit/pull/5292)
+- **[Livekit](https://github.com/livekit/livekit)** <sub>★ 23k</sub>: [whip: send error responses as JSON](https://github.com/livekit/livekit/pull/5292)
 - **[Pipecat](https://github.com/pipecat-ai/pipecat)** <sub>★ 18k</sub>: [fix(turns): compare combining marks in NormalizedMatch](https://github.com/pipecat-ai/pipecat/pull/7063)
 - **[PGlite](https://github.com/electric-sql/pglite)** <sub>★ 16k</sub>: [fix(pglite-sync): upgrade the Electric client so shape options accept liveSse](https://github.com/electric-sql/pglite/pull/1252)
 - **[GoFrame](https://github.com/gogf/gf)** <sub>★ 13k</sub>: [fix(os/gcache): lock the value function of GetOrSetFuncLock per key](https://github.com/gogf/gf/pull/5061)
 - **[OpenWhispr](https://github.com/OpenWhispr/openwhispr)** <sub>★ 13k</sub>: [feat(updater): skip an update version from the sidebar button](https://github.com/OpenWhispr/openwhispr/pull/3481)
 - **[MDN Web Docs](https://github.com/mdn/content)** <sub>★ 11k</sub>: [Optimizing canvas: recommend ImageBitmap for pre-rendered images](https://github.com/mdn/content/pull/46741)
 - **[Feishin](https://github.com/jeffvli/feishin)** <sub>★ 11k</sub>: [fix(api): URL-encode the Navidrome username in the Subsonic credential](https://github.com/jeffvli/feishin/pull/2744)
-- **[POCO C++](https://github.com/pocoproject/poco)** <sub>★ 9.5k</sub>: [fix(Net): Socket::select() rejects closed sockets with poll(); HTTP read() rejects what write() rejects](https://github.com/pocoproject/poco/pull/5789)
 - **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** <sub>★ 8.7k</sub>: [fix: prune unused components that refer to themselves or to each other](https://github.com/oapi-codegen/oapi-codegen/pull/2701)
-- **[Dograh](https://github.com/dograh-hq/dograh)** <sub>★ 6.3k</sub>: [fix(greeting): count Chinese and Japanese words in greeting barge-in](https://github.com/dograh-hq/dograh/pull/1019)
 - **[Crow](https://github.com/CrowCpp/Crow)** <sub>★ 5k</sub>: [keep the completion handler alive while response::end() calls it](https://github.com/CrowCpp/Crow/pull/1318)
 - **[Glaze](https://github.com/stephenberry/glaze)** <sub>★ 3.1k</sub>: [Read empty NDJSON from a default constructed string_view as no records](https://github.com/stephenberry/glaze/pull/3192)
 - **[Pint](https://github.com/hgrecco/pint)** <sub>★ 2.8k</sub>: [Treat `^` followed by a width as centre alignment in quantity format specs](https://github.com/hgrecco/pint/pull/2591)
-- **[bpython](https://github.com/bpython/bpython)** <sub>★ 2.8k</sub>: [Don't crash when printing text the terminal cannot encode](https://github.com/bpython/bpython/pull/1064)
 - **[Ten-vad](https://github.com/TEN-framework/ten-vad)** <sub>★ 2.3k</sub>: [Raise when native VAD processing fails](https://github.com/TEN-framework/ten-vad/pull/98)
 - **[Voicemode](https://github.com/mbailey/voicemode)** <sub>★ 1.5k</sub>: [fix(tts): keep every word of an unquoted pronounce replacement](https://github.com/mbailey/voicemode/pull/615)
 - **[s3fs](https://github.com/fsspec/s3fs)** <sub>★ 1k</sub>: [Recognize expired reads by the S3 error code](https://github.com/fsspec/s3fs/pull/1099)
-- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 564</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
-- **[Components-js](https://github.com/livekit/components-js)** <sub>★ 481</sub>: [fix(core): match standard participants by kind](https://github.com/livekit/components-js/pull/1531)
+- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 566</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
 - **[Elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js)** <sub>★ 457</sub>: [fix(music): let API errors from composeDetailed() reach the caller](https://github.com/elevenlabs/elevenlabs-js/pull/514)
-- **[VoicEra](https://github.com/COSS-India/VoicEra)** <sub>★ 318</sub>: [Release the campaign call slot when dispatch fails before dialling](https://github.com/COSS-India/VoicEra/pull/279)
+- **[VoicEra](https://github.com/COSS-India/VoicEra)** <sub>★ 319</sub>: [Release the campaign call slot when dispatch fails before dialling](https://github.com/COSS-India/VoicEra/pull/279)
 - **[Deepgram-js-sdk](https://github.com/deepgram/deepgram-js-sdk)** <sub>★ 290</sub>: [fix(transport): implement waitForOpen() for custom transports](https://github.com/deepgram/deepgram-js-sdk/pull/611)
 - **[AssemblyAI SDK](https://github.com/AssemblyAI/assemblyai-python-sdk)** <sub>★ 212</sub>: [fix(tts): refuse encoding=mp3 when a TTS session is built](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/328)
 - **[AssemblyAI SDK](https://github.com/AssemblyAI/assemblyai-python-sdk)** <sub>★ 212</sub>: [fix(dictation): size the open_live worker pool for I/O, not CPU count](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/327)
@@ -145,10 +145,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="593 contributions in the last 12 months across 49 active days, most recently on 2 Dec 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="598 contributions in the last 12 months across 50 active days, most recently on 3 Dec 2026.">
 </picture>
 
-<sub>593 contributions in the last 12 months across 49 active days, most recently on 2 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>598 contributions in the last 12 months across 50 active days, most recently on 3 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
