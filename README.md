@@ -44,11 +44,12 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="36 pull requests merged into open-source projects with 696k stars between them, 32 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="37 pull requests merged into open-source projects with 765k stars between them, 31 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
 - **[POCO C++](https://github.com/pocoproject/poco)** <sub>★ 9.5k</sub>: [fix(Net): Socket::select() rejects closed sockets with poll(); HTTP read() rejects what write() rejects](https://github.com/pocoproject/poco/pull/5789)
 - **[Components-js](https://github.com/livekit/components-js)** <sub>★ 481</sub>: [fix(core): match standard participants by kind](https://github.com/livekit/components-js/pull/1531)
 - **[Dograh](https://github.com/dograh-hq/dograh)** <sub>★ 6.3k</sub>: [fix(greeting): count Chinese and Japanese words in greeting barge-in](https://github.com/dograh-hq/dograh/pull/1019)
@@ -75,22 +76,21 @@ The source is private; the product is live.
 - **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Accept max_tokens in the OpenAI-compatible chat completions endpoint](https://github.com/neuml/txtai/pull/1720)
 - **[txtai](https://github.com/neuml/txtai)** <sub>★ 14k</sub>: [Skip LiteLLM stream chunks without choices](https://github.com/neuml/txtai/pull/1719)
 - **[Wallos](https://github.com/ellite/Wallos)** <sub>★ 9k</sub>: [feat(i18n): add Hindi (hi) translation](https://github.com/ellite/Wallos/pull/1330)
-- **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.8k</sub>: [Accept positional arguments in sort, dictsort, unique, min and max](https://github.com/mitsuhiko/minijinja/pull/1045)
+- **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.9k</sub>: [Accept positional arguments in sort, dictsort, unique, min and max](https://github.com/mitsuhiko/minijinja/pull/1045)
 - **[ogen](https://github.com/ogen-go/ogen)** <sub>★ 2.2k</sub>: [fix(gen): handle null in optional nullable objects without properties](https://github.com/ogen-go/ogen/pull/1810)
 - **[wallabag](https://github.com/wallabag/wallabag)** <sub>★ 13k</sub>: [Remove invalid UTF-8 characters from imported titles](https://github.com/wallabag/wallabag/pull/9279)
-- **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.8k</sub>: [Accept a string as the width of the indent filter](https://github.com/mitsuhiko/minijinja/pull/1044)
-- **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.8k</sub>: [Keep ~ unescaped in the urlencode filter](https://github.com/mitsuhiko/minijinja/pull/1043)
+- **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.9k</sub>: [Accept a string as the width of the indent filter](https://github.com/mitsuhiko/minijinja/pull/1044)
+- **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.9k</sub>: [Keep ~ unescaped in the urlencode filter](https://github.com/mitsuhiko/minijinja/pull/1043)
 - **[Dozzle](https://github.com/amir20/dozzle)** <sub>★ 15k</sub>: [feat(i18n): add Hindi translation](https://github.com/amir20/dozzle/pull/5751)
 - **[RapidFuzz](https://github.com/rapidfuzz/RapidFuzz)** <sub>★ 4.2k</sub>: [Replace underscores in the pure Python default_process](https://github.com/rapidfuzz/RapidFuzz/pull/521)
 - **[FreshRSS](https://github.com/FreshRSS/FreshRSS)** <sub>★ 17k</sub>: [Add Hindi (hi) translation](https://github.com/FreshRSS/FreshRSS/pull/9645)
 - **[Glances](https://github.com/nicolargo/glances)** <sub>★ 34k</sub>: [fix(mqtt): keep dotted item keys as one topic level](https://github.com/nicolargo/glances/pull/3882)
-- **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 477</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
+- **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 478</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (32)</summary>
+<summary>In review (31)</summary>
 
 - **[Hello-algo](https://github.com/krahets/hello-algo)** <sub>★ 133k</sub>: [fix: take the XOR hash modulo the prime instead of masking with it](https://github.com/krahets/hello-algo/pull/2057)
-- **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
 - **[MarkText](https://github.com/marktext/marktext)** <sub>★ 65k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
 - **[Socket.io](https://github.com/socketio/socket.io)** <sub>★ 63k</sub>: [fix(adapter): do not retain unused namespaces with connection state recovery](https://github.com/socketio/socket.io/pull/5653)
 - **[Jadx](https://github.com/skylot/jadx)** <sub>★ 52k</sub>: [fix(core): keep long type of a constant in shifts and constant arithmetic](https://github.com/skylot/jadx/pull/3114)
@@ -115,7 +115,7 @@ The source is private; the product is live.
 - **[Ten-vad](https://github.com/TEN-framework/ten-vad)** <sub>★ 2.3k</sub>: [Raise when native VAD processing fails](https://github.com/TEN-framework/ten-vad/pull/98)
 - **[Voicemode](https://github.com/mbailey/voicemode)** <sub>★ 1.5k</sub>: [fix(tts): keep every word of an unquoted pronounce replacement](https://github.com/mbailey/voicemode/pull/615)
 - **[s3fs](https://github.com/fsspec/s3fs)** <sub>★ 1k</sub>: [Recognize expired reads by the S3 error code](https://github.com/fsspec/s3fs/pull/1099)
-- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 573</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
+- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 574</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
 - **[Elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js)** <sub>★ 457</sub>: [fix(music): let API errors from composeDetailed() reach the caller](https://github.com/elevenlabs/elevenlabs-js/pull/514)
 - **[VoicEra](https://github.com/COSS-India/VoicEra)** <sub>★ 322</sub>: [Release the campaign call slot when dispatch fails before dialling](https://github.com/COSS-India/VoicEra/pull/279)
 - **[Deepgram-js-sdk](https://github.com/deepgram/deepgram-js-sdk)** <sub>★ 291</sub>: [fix(transport): implement waitForOpen() for custom transports](https://github.com/deepgram/deepgram-js-sdk/pull/611)
@@ -145,10 +145,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="598 contributions in the last 12 months across 50 active days, most recently on 3 Dec 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="599 contributions in the last 12 months across 51 active days, most recently on 6 Dec 2026.">
 </picture>
 
-<sub>598 contributions in the last 12 months across 50 active days, most recently on 3 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>599 contributions in the last 12 months across 51 active days, most recently on 6 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
