@@ -44,11 +44,12 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="39 pull requests merged into open-source projects with 769k stars between them, 32 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="40 pull requests merged into open-source projects with 774k stars between them, 31 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[Crow](https://github.com/CrowCpp/Crow)** <sub>★ 5k</sub>: [keep the completion handler alive while response::end() calls it](https://github.com/CrowCpp/Crow/pull/1318)
 - **[bpython](https://github.com/bpython/bpython)** <sub>★ 2.8k</sub>: [Don't crash when the current line contains control characters](https://github.com/bpython/bpython/pull/1068)
 - **[Ten-vad](https://github.com/TEN-framework/ten-vad)** <sub>★ 2.3k</sub>: [Raise when native VAD processing fails](https://github.com/TEN-framework/ten-vad/pull/98)
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
@@ -90,7 +91,7 @@ The source is private; the product is live.
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 478</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (32)</summary>
+<summary>In review (31)</summary>
 
 - **[Hello-algo](https://github.com/krahets/hello-algo)** <sub>★ 133k</sub>: [fix: take the XOR hash modulo the prime instead of masking with it](https://github.com/krahets/hello-algo/pull/2057)
 - **[MarkText](https://github.com/marktext/marktext)** <sub>★ 65k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
@@ -112,15 +113,14 @@ The source is private; the product is live.
 - **[Feishin](https://github.com/jeffvli/feishin)** <sub>★ 11k</sub>: [fix(api): URL-encode the Navidrome username in the Subsonic credential](https://github.com/jeffvli/feishin/pull/2744)
 - **[Pocket-tts](https://github.com/kyutai-labs/pocket-tts)** <sub>★ 11k</sub>: [Read float and extensible WAV voice prompts with soundfile](https://github.com/kyutai-labs/pocket-tts/pull/462)
 - **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** <sub>★ 8.7k</sub>: [fix: prune unused components that refer to themselves or to each other](https://github.com/oapi-codegen/oapi-codegen/pull/2701)
-- **[Crow](https://github.com/CrowCpp/Crow)** <sub>★ 5k</sub>: [keep the completion handler alive while response::end() calls it](https://github.com/CrowCpp/Crow/pull/1318)
 - **[WhisperLive](https://github.com/collabora/WhisperLive)** <sub>★ 4.4k</sub>: [fix(client): resample RTSP and HLS audio to 16 kHz mono](https://github.com/collabora/WhisperLive/pull/585)
 - **[Glaze](https://github.com/stephenberry/glaze)** <sub>★ 3.1k</sub>: [Read empty NDJSON from a default constructed string_view as no records](https://github.com/stephenberry/glaze/pull/3192)
 - **[Pint](https://github.com/hgrecco/pint)** <sub>★ 2.8k</sub>: [Treat `^` followed by a width as centre alignment in quantity format specs](https://github.com/hgrecco/pint/pull/2591)
 - **[Voicemode](https://github.com/mbailey/voicemode)** <sub>★ 1.5k</sub>: [fix(tts): keep every word of an unquoted pronounce replacement](https://github.com/mbailey/voicemode/pull/615)
 - **[s3fs](https://github.com/fsspec/s3fs)** <sub>★ 1k</sub>: [Recognize expired reads by the S3 error code](https://github.com/fsspec/s3fs/pull/1099)
-- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 581</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
+- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 584</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
 - **[Elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js)** <sub>★ 457</sub>: [fix(music): let API errors from composeDetailed() reach the caller](https://github.com/elevenlabs/elevenlabs-js/pull/514)
-- **[VoicEra](https://github.com/COSS-India/VoicEra)** <sub>★ 323</sub>: [Release the campaign call slot when dispatch fails before dialling](https://github.com/COSS-India/VoicEra/pull/279)
+- **[VoicEra](https://github.com/COSS-India/VoicEra)** <sub>★ 324</sub>: [Release the campaign call slot when dispatch fails before dialling](https://github.com/COSS-India/VoicEra/pull/279)
 - **[Deepgram-js-sdk](https://github.com/deepgram/deepgram-js-sdk)** <sub>★ 291</sub>: [fix(transport): implement waitForOpen() for custom transports](https://github.com/deepgram/deepgram-js-sdk/pull/611)
 - **[AssemblyAI SDK](https://github.com/AssemblyAI/assemblyai-python-sdk)** <sub>★ 212</sub>: [fix(tts): refuse encoding=mp3 when a TTS session is built](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/328)
 - **[AssemblyAI SDK](https://github.com/AssemblyAI/assemblyai-python-sdk)** <sub>★ 212</sub>: [fix(dictation): size the open_live worker pool for I/O, not CPU count](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/327)
@@ -148,10 +148,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="606 contributions in the last 12 months across 52 active days, most recently on 7 Dec 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="607 contributions in the last 12 months across 52 active days, most recently on 7 Dec 2026.">
 </picture>
 
-<sub>606 contributions in the last 12 months across 52 active days, most recently on 7 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>607 contributions in the last 12 months across 52 active days, most recently on 7 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
