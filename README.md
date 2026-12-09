@@ -44,7 +44,7 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="40 pull requests merged into open-source projects with 774k stars between them, 31 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="40 pull requests merged into open-source projects with 775k stars between them, 31 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
@@ -71,7 +71,7 @@ The source is private; the product is live.
 - **[Rustpbx](https://github.com/restsend/rustpbx)** <sub>★ 874</sub>: [fix(media): skip the RIFF pad byte after odd-sized WAV chunks](https://github.com/restsend/rustpbx/pull/315)
 - **[Audio.cpp](https://github.com/0xShug0/audio.cpp)** <sub>★ 4.7k</sub>: [text: count characters, not bytes, when wrapping subtitle lines](https://github.com/0xShug0/audio.cpp/pull/1472)
 - **[Edge-tts](https://github.com/rany2/edge-tts)** <sub>★ 13k</sub>: [fix: keep a custom connector open between requests](https://github.com/rany2/edge-tts/pull/532)
-- **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 78k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
+- **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 79k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
 - **[JBang](https://github.com/jbangdev/jbang)** <sub>★ 1.9k</sub>: [fix: stop //SOURCES that point back to a file through .. from recursing forever](https://github.com/jbangdev/jbang/pull/2768)
 - **[JBang](https://github.com/jbangdev/jbang)** <sub>★ 1.9k</sub>: [fix: report JSON errors in a catalog instead of "Unable to download catalog ... via null"](https://github.com/jbangdev/jbang/pull/2769)
 - **[VSCodeVim](https://github.com/VSCodeVim/Vim)** <sub>★ 15k</sub>: [Don't leave a selection after &lt;C-o&gt; with G, gg, H or L](https://github.com/VSCodeVim/Vim/pull/10163)
