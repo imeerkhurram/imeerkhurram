@@ -44,11 +44,12 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="43 pull requests merged into open-source projects with 783k stars between them, 31 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="44 pull requests merged into open-source projects with 797k stars between them, 30 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[GoFrame](https://github.com/gogf/gf)** <sub>★ 13k</sub>: [fix(os/gcache): lock the value function of GetOrSetFuncLock per key](https://github.com/gogf/gf/pull/5061)
 - **[AVA-AI-Voice-Agent-for-Asterisk](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk)** <sub>★ 1.3k</sub>: [fix(tools): accept non-object raw JSON from in-call HTTP tools](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk/pull/1001)
 - **[Minutes](https://github.com/silverstein/minutes)** <sub>★ 1.6k</sub>: [fix(whisper-guard): keep speech before a trailing voice command](https://github.com/silverstein/minutes/pull/1515)
 - **[WhisperLive](https://github.com/collabora/WhisperLive)** <sub>★ 4.4k</sub>: [fix(client): resample RTSP and HLS audio to 16 kHz mono](https://github.com/collabora/WhisperLive/pull/585)
@@ -57,7 +58,7 @@ The source is private; the product is live.
 - **[Ten-vad](https://github.com/TEN-framework/ten-vad)** <sub>★ 2.3k</sub>: [Raise when native VAD processing fails](https://github.com/TEN-framework/ten-vad/pull/98)
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
 - **[POCO C++](https://github.com/pocoproject/poco)** <sub>★ 9.5k</sub>: [fix(Net): Socket::select() rejects closed sockets with poll(); HTTP read() rejects what write() rejects](https://github.com/pocoproject/poco/pull/5789)
-- **[Components-js](https://github.com/livekit/components-js)** <sub>★ 484</sub>: [fix(core): match standard participants by kind](https://github.com/livekit/components-js/pull/1531)
+- **[Components-js](https://github.com/livekit/components-js)** <sub>★ 485</sub>: [fix(core): match standard participants by kind](https://github.com/livekit/components-js/pull/1531)
 - **[Dograh](https://github.com/dograh-hq/dograh)** <sub>★ 6.4k</sub>: [fix(greeting): count Chinese and Japanese words in greeting barge-in](https://github.com/dograh-hq/dograh/pull/1019)
 - **[Pyenv](https://github.com/pyenv/pyenv)** <sub>★ 45k</sub>: [uninstall: reject invalid version names that would match the version dir or its ancestor](https://github.com/pyenv/pyenv/pull/3666)
 - **[bpython](https://github.com/bpython/bpython)** <sub>★ 2.8k</sub>: [Don't crash when printing text the terminal cannot encode](https://github.com/bpython/bpython/pull/1064)
@@ -94,7 +95,7 @@ The source is private; the product is live.
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 480</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (31)</summary>
+<summary>In review (30)</summary>
 
 - **[Hello-algo](https://github.com/krahets/hello-algo)** <sub>★ 133k</sub>: [fix: take the XOR hash modulo the prime instead of masking with it](https://github.com/krahets/hello-algo/pull/2057)
 - **[MarkText](https://github.com/marktext/marktext)** <sub>★ 65k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
@@ -110,7 +111,6 @@ The source is private; the product is live.
 - **[Livekit](https://github.com/livekit/livekit)** <sub>★ 23k</sub>: [whip: send error responses as JSON](https://github.com/livekit/livekit/pull/5292)
 - **[Pipecat](https://github.com/pipecat-ai/pipecat)** <sub>★ 18k</sub>: [fix(turns): compare combining marks in NormalizedMatch](https://github.com/pipecat-ai/pipecat/pull/7063)
 - **[PGlite](https://github.com/electric-sql/pglite)** <sub>★ 16k</sub>: [fix(pglite-sync): upgrade the Electric client so shape options accept liveSse](https://github.com/electric-sql/pglite/pull/1252)
-- **[GoFrame](https://github.com/gogf/gf)** <sub>★ 13k</sub>: [fix(os/gcache): lock the value function of GetOrSetFuncLock per key](https://github.com/gogf/gf/pull/5061)
 - **[OpenWhispr](https://github.com/OpenWhispr/openwhispr)** <sub>★ 13k</sub>: [feat(updater): skip an update version from the sidebar button](https://github.com/OpenWhispr/openwhispr/pull/3481)
 - **[WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit)** <sub>★ 11k</sub>: [fix: replace changed lines when rebuilding state in diff mode](https://github.com/QuentinFuxa/WhisperLiveKit/pull/515)
 - **[MDN Web Docs](https://github.com/mdn/content)** <sub>★ 11k</sub>: [Optimizing canvas: recommend ImageBitmap for pre-rendered images](https://github.com/mdn/content/pull/46741)
@@ -151,10 +151,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="621 contributions in the last 12 months across 54 active days, most recently on 11 Dec 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="622 contributions in the last 12 months across 54 active days, most recently on 11 Dec 2026.">
 </picture>
 
-<sub>621 contributions in the last 12 months across 54 active days, most recently on 11 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>622 contributions in the last 12 months across 54 active days, most recently on 11 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
