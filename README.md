@@ -44,11 +44,13 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="44 pull requests merged into open-source projects with 797k stars between them, 30 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="46 pull requests merged into open-source projects with 797k stars between them, 30 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[AssemblyAI SDK](https://github.com/AssemblyAI/assemblyai-python-sdk)** <sub>★ 213</sub>: [fix(dictation): size the open_live worker pool for I/O, not CPU count](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/327)
+- **[AssemblyAI SDK](https://github.com/AssemblyAI/assemblyai-python-sdk)** <sub>★ 213</sub>: [fix(tts): refuse encoding=mp3 when a TTS session is built](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/328)
 - **[GoFrame](https://github.com/gogf/gf)** <sub>★ 13k</sub>: [fix(os/gcache): lock the value function of GetOrSetFuncLock per key](https://github.com/gogf/gf/pull/5061)
 - **[AVA-AI-Voice-Agent-for-Asterisk](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk)** <sub>★ 1.3k</sub>: [fix(tools): accept non-object raw JSON from in-call HTTP tools](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk/pull/1001)
 - **[Minutes](https://github.com/silverstein/minutes)** <sub>★ 1.6k</sub>: [fix(whisper-guard): keep speech before a trailing voice command](https://github.com/silverstein/minutes/pull/1515)
@@ -98,6 +100,7 @@ The source is private; the product is live.
 <summary>In review (30)</summary>
 
 - **[Hello-algo](https://github.com/krahets/hello-algo)** <sub>★ 133k</sub>: [fix: take the XOR hash modulo the prime instead of masking with it](https://github.com/krahets/hello-algo/pull/2057)
+- **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 79k</sub>: [`@remotion/lambda-python`: Serialize `out_name` objects in camelCase](https://github.com/remotion-dev/remotion/pull/14008)
 - **[MarkText](https://github.com/marktext/marktext)** <sub>★ 65k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
 - **[Socket.io](https://github.com/socketio/socket.io)** <sub>★ 63k</sub>: [fix(adapter): do not retain unused namespaces with connection state recovery](https://github.com/socketio/socket.io/pull/5653)
 - **[Jadx](https://github.com/skylot/jadx)** <sub>★ 52k</sub>: [fix(core): keep long type of a constant in shifts and constant arithmetic](https://github.com/skylot/jadx/pull/3114)
@@ -117,6 +120,7 @@ The source is private; the product is live.
 - **[Feishin](https://github.com/jeffvli/feishin)** <sub>★ 11k</sub>: [fix(api): URL-encode the Navidrome username in the Subsonic credential](https://github.com/jeffvli/feishin/pull/2744)
 - **[Pocket-tts](https://github.com/kyutai-labs/pocket-tts)** <sub>★ 11k</sub>: [Read float and extensible WAV voice prompts with soundfile](https://github.com/kyutai-labs/pocket-tts/pull/462)
 - **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** <sub>★ 8.7k</sub>: [fix: prune unused components that refer to themselves or to each other](https://github.com/oapi-codegen/oapi-codegen/pull/2701)
+- **[Tox](https://github.com/tox-dev/tox)** <sub>★ 4k</sub>: [🐛 fix(python): anchor relative base_python paths to tox_root](https://github.com/tox-dev/tox/pull/4684)
 - **[Glaze](https://github.com/stephenberry/glaze)** <sub>★ 3.1k</sub>: [Read empty NDJSON from a default constructed string_view as no records](https://github.com/stephenberry/glaze/pull/3192)
 - **[Pint](https://github.com/hgrecco/pint)** <sub>★ 2.8k</sub>: [Treat `^` followed by a width as centre alignment in quantity format specs](https://github.com/hgrecco/pint/pull/2591)
 - **[Voicemode](https://github.com/mbailey/voicemode)** <sub>★ 1.5k</sub>: [fix(tts): keep every word of an unquoted pronounce replacement](https://github.com/mbailey/voicemode/pull/615)
@@ -125,8 +129,6 @@ The source is private; the product is live.
 - **[Elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js)** <sub>★ 457</sub>: [fix(music): let API errors from composeDetailed() reach the caller](https://github.com/elevenlabs/elevenlabs-js/pull/514)
 - **[VoicEra](https://github.com/COSS-India/VoicEra)** <sub>★ 325</sub>: [Release the campaign call slot when dispatch fails before dialling](https://github.com/COSS-India/VoicEra/pull/279)
 - **[Deepgram-js-sdk](https://github.com/deepgram/deepgram-js-sdk)** <sub>★ 291</sub>: [fix(transport): implement waitForOpen() for custom transports](https://github.com/deepgram/deepgram-js-sdk/pull/611)
-- **[AssemblyAI SDK](https://github.com/AssemblyAI/assemblyai-python-sdk)** <sub>★ 213</sub>: [fix(tts): refuse encoding=mp3 when a TTS session is built](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/328)
-- **[AssemblyAI SDK](https://github.com/AssemblyAI/assemblyai-python-sdk)** <sub>★ 213</sub>: [fix(dictation): size the open_live worker pool for I/O, not CPU count](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/327)
 
 </details>
 
@@ -151,10 +153,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="622 contributions in the last 12 months across 54 active days, most recently on 11 Dec 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="627 contributions in the last 12 months across 55 active days, most recently on 12 Dec 2026.">
 </picture>
 
-<sub>622 contributions in the last 12 months across 54 active days, most recently on 11 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>627 contributions in the last 12 months across 55 active days, most recently on 12 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
