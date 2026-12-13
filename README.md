@@ -44,7 +44,7 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="47 pull requests merged into open-source projects with 801k stars between them, 29 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="47 pull requests merged into open-source projects with 802k stars between them, 36 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
@@ -75,7 +75,7 @@ The source is private; the product is live.
 - **[Fun-ASR](https://github.com/QwenAudio/Fun-ASR)** <sub>★ 1.6k</sub>: [fix(client): pick the channel before resampling stereo files](https://github.com/QwenAudio/Fun-ASR/pull/181)
 - **[pymodbus](https://github.com/pymodbus-dev/pymodbus)** <sub>★ 2.8k</sub>: [Add max_connections to the tcp/tls/udp server](https://github.com/pymodbus-dev/pymodbus/pull/3107)
 - **[FluidAudio](https://github.com/FluidInference/FluidAudio)** <sub>★ 3.4k</sub>: [fix(tts/supertonic3): don't split numbers at their commas](https://github.com/FluidInference/FluidAudio/pull/1219)
-- **[Rustpbx](https://github.com/restsend/rustpbx)** <sub>★ 875</sub>: [fix(media): skip the RIFF pad byte after odd-sized WAV chunks](https://github.com/restsend/rustpbx/pull/315)
+- **[Rustpbx](https://github.com/restsend/rustpbx)** <sub>★ 876</sub>: [fix(media): skip the RIFF pad byte after odd-sized WAV chunks](https://github.com/restsend/rustpbx/pull/315)
 - **[Audio.cpp](https://github.com/0xShug0/audio.cpp)** <sub>★ 4.8k</sub>: [text: count characters, not bytes, when wrapping subtitle lines](https://github.com/0xShug0/audio.cpp/pull/1472)
 - **[Edge-tts](https://github.com/rany2/edge-tts)** <sub>★ 13k</sub>: [fix: keep a custom connector open between requests](https://github.com/rany2/edge-tts/pull/532)
 - **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 79k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
@@ -98,10 +98,9 @@ The source is private; the product is live.
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 479</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (29)</summary>
+<summary>In review (36)</summary>
 
 - **[Hello-algo](https://github.com/krahets/hello-algo)** <sub>★ 133k</sub>: [fix: take the XOR hash modulo the prime instead of masking with it](https://github.com/krahets/hello-algo/pull/2057)
-- **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 79k</sub>: [`@remotion/lambda-python`: Serialize `out_name` objects in camelCase](https://github.com/remotion-dev/remotion/pull/14008)
 - **[MarkText](https://github.com/marktext/marktext)** <sub>★ 65k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
 - **[Socket.io](https://github.com/socketio/socket.io)** <sub>★ 63k</sub>: [fix(adapter): do not retain unused namespaces with connection state recovery](https://github.com/socketio/socket.io/pull/5653)
 - **[Jadx](https://github.com/skylot/jadx)** <sub>★ 52k</sub>: [fix(core): keep long type of a constant in shifts and constant arithmetic](https://github.com/skylot/jadx/pull/3114)
@@ -115,15 +114,23 @@ The source is private; the product is live.
 - **[Livekit](https://github.com/livekit/livekit)** <sub>★ 23k</sub>: [whip: send error responses as JSON](https://github.com/livekit/livekit/pull/5292)
 - **[Pipecat](https://github.com/pipecat-ai/pipecat)** <sub>★ 18k</sub>: [fix(turns): compare combining marks in NormalizedMatch](https://github.com/pipecat-ai/pipecat/pull/7063)
 - **[PGlite](https://github.com/electric-sql/pglite)** <sub>★ 16k</sub>: [fix(pglite-sync): upgrade the Electric client so shape options accept liveSse](https://github.com/electric-sql/pglite/pull/1252)
+- **[Dozzle](https://github.com/amir20/dozzle)** <sub>★ 15k</sub>: [fix(notifications): copy event attributes before adding healthStatus](https://github.com/amir20/dozzle/pull/5825)
 - **[OpenWhispr](https://github.com/OpenWhispr/openwhispr)** <sub>★ 13k</sub>: [feat(updater): skip an update version from the sidebar button](https://github.com/OpenWhispr/openwhispr/pull/3481)
 - **[WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit)** <sub>★ 11k</sub>: [fix: replace changed lines when rebuilding state in diff mode](https://github.com/QuentinFuxa/WhisperLiveKit/pull/515)
 - **[MDN Web Docs](https://github.com/mdn/content)** <sub>★ 11k</sub>: [Optimizing canvas: recommend ImageBitmap for pre-rendered images](https://github.com/mdn/content/pull/46741)
 - **[Feishin](https://github.com/jeffvli/feishin)** <sub>★ 11k</sub>: [fix(api): URL-encode the Navidrome username in the Subsonic credential](https://github.com/jeffvli/feishin/pull/2744)
 - **[Pocket-tts](https://github.com/kyutai-labs/pocket-tts)** <sub>★ 11k</sub>: [Read float and extensible WAV voice prompts with soundfile](https://github.com/kyutai-labs/pocket-tts/pull/462)
+- **[POCO C++](https://github.com/pocoproject/poco)** <sub>★ 9.5k</sub>: [fix(Util): PropertyFileConfiguration include scan skips continuation lines #5636](https://github.com/pocoproject/poco/pull/5898)
 - **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** <sub>★ 8.7k</sub>: [fix: prune unused components that refer to themselves or to each other](https://github.com/oapi-codegen/oapi-codegen/pull/2701)
+- **[Conform.nvim](https://github.com/stevearc/conform.nvim)** <sub>★ 5.6k</sub>: [fix(docformatter): use a temp file name that is not hidden](https://github.com/stevearc/conform.nvim/pull/918)
+- **[Absinthe](https://github.com/absinthe-graphql/absinthe)** <sub>★ 4.4k</sub>: [fix: format definitions and extensions without fields](https://github.com/absinthe-graphql/absinthe/pull/1520)
+- **[Libarchive](https://github.com/libarchive/libarchive)** <sub>★ 3.7k</sub>: [write_disk: clean up the hardlink target before the self-link check](https://github.com/libarchive/libarchive/pull/3995)
 - **[Glaze](https://github.com/stephenberry/glaze)** <sub>★ 3.1k</sub>: [Read empty NDJSON from a default constructed string_view as no records](https://github.com/stephenberry/glaze/pull/3192)
 - **[Pint](https://github.com/hgrecco/pint)** <sub>★ 2.8k</sub>: [Treat `^` followed by a width as centre alignment in quantity format specs](https://github.com/hgrecco/pint/pull/2591)
+- **[Arch](https://github.com/bashtage/arch)** <sub>★ 1.7k</sub>: [BUG: Use the first shock in EWMA and RiskMetrics2006 simulate](https://github.com/bashtage/arch/pull/1066)
+- **[Commonmark.js](https://github.com/commonmark/commonmark.js)** <sub>★ 1.6k</sub>: [Fix exponential backtracking in unclosed link titles](https://github.com/commonmark/commonmark.js/pull/322)
 - **[Voicemode](https://github.com/mbailey/voicemode)** <sub>★ 1.5k</sub>: [fix(tts): keep every word of an unquoted pronounce replacement](https://github.com/mbailey/voicemode/pull/615)
+- **[Enet](https://github.com/zpl-c/enet)** <sub>★ 1.1k</sub>: [Keep packets sent with ENET_PACKET_FLAG_UNTHROTTLED out of the packet throttle](https://github.com/zpl-c/enet/pull/98)
 - **[s3fs](https://github.com/fsspec/s3fs)** <sub>★ 1k</sub>: [Recognize expired reads by the S3 error code](https://github.com/fsspec/s3fs/pull/1099)
 - **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 593</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
 - **[Elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js)** <sub>★ 457</sub>: [fix(music): let API errors from composeDetailed() reach the caller](https://github.com/elevenlabs/elevenlabs-js/pull/514)
@@ -153,10 +160,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="628 contributions in the last 12 months across 55 active days, most recently on 12 Dec 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="641 contributions in the last 12 months across 56 active days, most recently on 13 Dec 2026.">
 </picture>
 
-<sub>628 contributions in the last 12 months across 55 active days, most recently on 12 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>641 contributions in the last 12 months across 56 active days, most recently on 13 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
