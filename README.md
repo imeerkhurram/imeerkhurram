@@ -44,18 +44,22 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="62 pull requests merged into open-source projects with 891k stars between them, 94 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="66 pull requests merged into open-source projects with 937k stars between them, 89 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[Docx](https://github.com/dolanmiu/docx)** <sub>★ 6k</sub>: [docs: use the CharacterSet names the library exports (JIS, GB_2312)](https://github.com/dolanmiu/docx/pull/3962)
+- **[Validate](https://github.com/gookit/validate)** <sub>★ 1.2k</sub>: [docs(readme): fix two examples that don't compile and three filter names](https://github.com/gookit/validate/pull/377)
+- **[Mongoose](https://github.com/Automattic/mongoose)** <sub>★ 27k</sub>: [docs(schematypes): fix shadowed Number in alias example and UUID example for Mongoose 9](https://github.com/Automattic/mongoose/pull/16839)
+- **[WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit)** <sub>★ 11k</sub>: [fix: replace changed lines when rebuilding state in diff mode](https://github.com/QuentinFuxa/WhisperLiveKit/pull/515)
 - **[Compromise](https://github.com/spencermountain/compromise)** <sub>★ 12k</sub>: [docs(readme): match example output to what 14.21 prints](https://github.com/spencermountain/compromise/pull/1352)
 - **[Graphql-ws](https://github.com/enisdenjo/graphql-ws)** <sub>★ 1.9k</sub>: [docs: fix examples that do not run](https://github.com/enisdenjo/graphql-ws/pull/719)
 - **[Tablewriter](https://github.com/olekukonko/tablewriter)** <sub>★ 4.8k</sub>: [docs: fix MIGRATION.md examples that do not compile](https://github.com/olekukonko/tablewriter/pull/393)
 - **[Colord](https://github.com/omgovich/colord)** <sub>★ 1.9k</sub>: [docs: load the names plugin in the minify examples](https://github.com/omgovich/colord/pull/222)
 - **[Go-sqlbuilder](https://github.com/huandu/go-sqlbuilder)** <sub>★ 1.7k</sub>: [Fix three README examples that don't build or print the wrong output](https://github.com/huandu/go-sqlbuilder/pull/268)
 - **[Msgpack-python](https://github.com/msgpack/msgpack-python)** <sub>★ 2.1k</sub>: [README: show bytes in example output](https://github.com/msgpack/msgpack-python/pull/781)
-- **[Maturin](https://github.com/PyO3/maturin)** <sub>★ 6.1k</sub>: [docs: update `--timings` in the build and develop help output](https://github.com/PyO3/maturin/pull/3406)
+- **[Maturin](https://github.com/PyO3/maturin)** <sub>★ 6k</sub>: [docs: update `--timings` in the build and develop help output](https://github.com/PyO3/maturin/pull/3406)
 - **[Testcontainers-go](https://github.com/testcontainers/testcontainers-go)** <sub>★ 5.1k</sub>: [docs: fix WithFiles, WithMounts and WithSecrets examples](https://github.com/testcontainers/testcontainers-go/pull/4171)
 - **[Rsbuild](https://github.com/web-infra-dev/rsbuild)** <sub>★ 3.4k</sub>: [docs: fix invalid port and devtool in configuration examples](https://github.com/web-infra-dev/rsbuild/pull/9159)
 - **[Mikro-orm](https://github.com/mikro-orm/mikro-orm)** <sub>★ 9.3k</sub>: [docs: fix property builder calls and missing imports in Next.js and Kysely examples](https://github.com/mikro-orm/mikro-orm/pull/8922)
@@ -93,7 +97,7 @@ The source is private; the product is live.
 - **[Rustpbx](https://github.com/restsend/rustpbx)** <sub>★ 877</sub>: [fix(media): skip the RIFF pad byte after odd-sized WAV chunks](https://github.com/restsend/rustpbx/pull/315)
 - **[Audio.cpp](https://github.com/0xShug0/audio.cpp)** <sub>★ 4.8k</sub>: [text: count characters, not bytes, when wrapping subtitle lines](https://github.com/0xShug0/audio.cpp/pull/1472)
 - **[Edge-tts](https://github.com/rany2/edge-tts)** <sub>★ 13k</sub>: [fix: keep a custom connector open between requests](https://github.com/rany2/edge-tts/pull/532)
-- **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 79k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
+- **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 80k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
 - **[JBang](https://github.com/jbangdev/jbang)** <sub>★ 1.9k</sub>: [fix: stop //SOURCES that point back to a file through .. from recursing forever](https://github.com/jbangdev/jbang/pull/2768)
 - **[JBang](https://github.com/jbangdev/jbang)** <sub>★ 1.9k</sub>: [fix: report JSON errors in a catalog instead of "Unable to download catalog ... via null"](https://github.com/jbangdev/jbang/pull/2769)
 - **[VSCodeVim](https://github.com/VSCodeVim/Vim)** <sub>★ 15k</sub>: [Don't leave a selection after &lt;C-o&gt; with G, gg, H or L](https://github.com/VSCodeVim/Vim/pull/10163)
@@ -113,7 +117,7 @@ The source is private; the product is live.
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 479</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (94)</summary>
+<summary>In review (89)</summary>
 
 - **[Hello-algo](https://github.com/krahets/hello-algo)** <sub>★ 133k</sub>: [fix: take the XOR hash modulo the prime instead of masking with it](https://github.com/krahets/hello-algo/pull/2057)
 - **[MarkText](https://github.com/marktext/marktext)** <sub>★ 65k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
@@ -129,7 +133,6 @@ The source is private; the product is live.
 - **[react-spring](https://github.com/pmndrs/react-spring)** <sub>★ 29k</sub>: [fix(three): accept array springs on vector and euler props](https://github.com/pmndrs/react-spring/pull/2688)
 - **[Immer](https://github.com/immerjs/immer)** <sub>★ 29k</sub>: [docs: fix the reusable recipe type in the TypeScript guide](https://github.com/immerjs/immer/pull/1416)
 - **[Beszel](https://github.com/henrygd/beszel)** <sub>★ 28k</sub>: [feat(site): make URLs in container and systemd logs clickable](https://github.com/henrygd/beszel/pull/2949)
-- **[Mongoose](https://github.com/Automattic/mongoose)** <sub>★ 27k</sub>: [docs(schematypes): fix shadowed Number in alias example and UUID example for Mongoose 9](https://github.com/Automattic/mongoose/pull/16839)
 - **[Livekit](https://github.com/livekit/livekit)** <sub>★ 23k</sub>: [whip: send error responses as JSON](https://github.com/livekit/livekit/pull/5292)
 - **[FinGPT](https://github.com/AI4Finance-Foundation/FinGPT)** <sub>★ 22k</sub>: [docs: link the 8-bit training notebooks in Sentiment Analysis v3 README](https://github.com/AI4Finance-Foundation/FinGPT/pull/292)
 - **[Ava](https://github.com/avajs/ava)** <sub>★ 21k</sub>: [Fix the shared worker teardown example](https://github.com/avajs/ava/pull/3539)
@@ -139,7 +142,6 @@ The source is private; the product is live.
 - **[Node-redis](https://github.com/redis/node-redis)** <sub>★ 18k</sub>: [docs(time-series): fix the constant imports in the README](https://github.com/redis/node-redis/pull/3741)
 - **[PGlite](https://github.com/electric-sql/pglite)** <sub>★ 16k</sub>: [fix(pglite-sync): upgrade the Electric client so shape options accept liveSse](https://github.com/electric-sql/pglite/pull/1252)
 - **[OpenWhispr](https://github.com/OpenWhispr/openwhispr)** <sub>★ 13k</sub>: [feat(updater): skip an update version from the sidebar button](https://github.com/OpenWhispr/openwhispr/pull/3481)
-- **[WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit)** <sub>★ 11k</sub>: [fix: replace changed lines when rebuilding state in diff mode](https://github.com/QuentinFuxa/WhisperLiveKit/pull/515)
 - **[Feishin](https://github.com/jeffvli/feishin)** <sub>★ 11k</sub>: [fix(api): URL-encode the Navidrome username in the Subsonic credential](https://github.com/jeffvli/feishin/pull/2744)
 - **[Chroma.js](https://github.com/gka/chroma.js)** <sub>★ 11k</sub>: [docs: fix the deltaE import path in the tree-shaking example](https://github.com/gka/chroma.js/pull/446)
 - **[Pocket-tts](https://github.com/kyutai-labs/pocket-tts)** <sub>★ 11k</sub>: [Read float and extensible WAV voice prompts with soundfile](https://github.com/kyutai-labs/pocket-tts/pull/462)
@@ -151,7 +153,6 @@ The source is private; the product is live.
 - **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** <sub>★ 8.7k</sub>: [fix: prune unused components that refer to themselves or to each other](https://github.com/oapi-codegen/oapi-codegen/pull/2701)
 - **[Graphql-yoga](https://github.com/graphql-hive/graphql-yoga)** <sub>★ 8.5k</sub>: [docs: fix broken imports and typos in code examples](https://github.com/graphql-hive/graphql-yoga/pull/4701)
 - **[Mobx-state-tree](https://github.com/mobxjs/mobx-state-tree)** <sub>★ 7.1k</sub>: [docs: fix broken code examples](https://github.com/mobxjs/mobx-state-tree/pull/2328)
-- **[Docx](https://github.com/dolanmiu/docx)** <sub>★ 6k</sub>: [docs: use the CharacterSet names the library exports (JIS, GB_2312)](https://github.com/dolanmiu/docx/pull/3962)
 - **[Chrono](https://github.com/wanasit/chrono)** <sub>★ 5.3k</sub>: [docs: fix import and timezone examples in README](https://github.com/wanasit/chrono/pull/710)
 - **[Superjson](https://github.com/ravionhq/superjson)** <sub>★ 5.3k</sub>: [docs: show the real stringify and serialize output in the README](https://github.com/ravionhq/superjson/pull/392)
 - **[Wretch](https://github.com/elbywan/wretch)** <sub>★ 5.2k</sub>: [:memo: Fix the chaining and toFetch examples in the README](https://github.com/elbywan/wretch/pull/326)
@@ -168,7 +169,6 @@ The source is private; the product is live.
 - **[Minio-go](https://github.com/minio/minio-go)** <sub>★ 3k</sub>: [docs: fix API.md examples that don't compile](https://github.com/minio/minio-go/pull/2377)
 - **[Rueidis](https://github.com/redis/rueidis)** <sub>★ 3k</sub>: [docs: fix three README examples that don't compile](https://github.com/redis/rueidis/pull/1096)
 - **[Pint](https://github.com/hgrecco/pint)** <sub>★ 2.8k</sub>: [Treat `^` followed by a width as centre alignment in quantity format specs](https://github.com/hgrecco/pint/pull/2591)
-- **[Go-mysql-server](https://github.com/dolthub/go-mysql-server)** <sub>★ 2.7k</sub>: [Keep explicit full frames on named windows](https://github.com/dolthub/go-mysql-server/pull/4346)
 - **[Inquire](https://github.com/mikaelmello/inquire)** <sub>★ 2.7k</sub>: [Fix README examples that do not compile](https://github.com/mikaelmello/inquire/pull/369)
 - **[Calamine](https://github.com/tafia/calamine)** <sub>★ 2.5k</sub>: [docs: fix the README examples that no longer compile](https://github.com/tafia/calamine/pull/869)
 - **[Magicast](https://github.com/unjs/magicast)** <sub>★ 2.5k</sub>: [docs: fix README examples that do not run](https://github.com/unjs/magicast/pull/201)
@@ -191,7 +191,6 @@ The source is private; the product is live.
 - **[Dishka](https://github.com/reagento/dishka)** <sub>★ 1.3k</sub>: [Evaluate forward references with evaluate_forward_ref on Python 3.14+](https://github.com/reagento/dishka/pull/807)
 - **[Eventlet](https://github.com/eventlet/eventlet)** <sub>★ 1.3k</sub>: [greendns: hide cryptography's DSA deprecation warning while importing dnspython](https://github.com/eventlet/eventlet/pull/1121)
 - **[N42-gateway](https://github.com/n42-gateway/n42-gateway)** <sub>★ 1.2k</sub>: [fix: keep query string on gateway api redirects](https://github.com/n42-gateway/n42-gateway/pull/1627)
-- **[Validate](https://github.com/gookit/validate)** <sub>★ 1.2k</sub>: [docs(readme): fix two examples that don't compile and three filter names](https://github.com/gookit/validate/pull/377)
 - **[Enet](https://github.com/zpl-c/enet)** <sub>★ 1.1k</sub>: [Keep packets sent with ENET_PACKET_FLAG_UNTHROTTLED out of the packet throttle](https://github.com/zpl-c/enet/pull/98)
 - **[Ollama-rs](https://github.com/pepperoni21/ollama-rs)** <sub>★ 1.1k</sub>: [Fix two README examples that don't compile](https://github.com/pepperoni21/ollama-rs/pull/426)
 - **[s3fs](https://github.com/fsspec/s3fs)** <sub>★ 1k</sub>: [Recognize expired reads by the S3 error code](https://github.com/fsspec/s3fs/pull/1099)
@@ -202,10 +201,10 @@ The source is private; the product is live.
 - **[PipelineC](https://github.com/JulianKemmerer/PipelineC)** <sub>★ 757</sub>: [Type the fields of a struct built with _replace() or _make()](https://github.com/JulianKemmerer/PipelineC/pull/449)
 - **[Mapproxy](https://github.com/mapproxy/mapproxy)** <sub>★ 680</sub>: [fix: load zoom level 0 from sqlite and geopackage level caches](https://github.com/mapproxy/mapproxy/pull/1590)
 - **[Yak](https://github.com/galaxuslabs/yak)** <sub>★ 616</sub>: [Keep the class of a nested css when a condition inside it is an empty string](https://github.com/galaxuslabs/yak/pull/855)
-- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 594</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
+- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 596</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
 - **[Let-go](https://github.com/nooga/let-go)** <sub>★ 587</sub>: [fix(vm): NaN is unordered against a Ratio or a BigDecimal](https://github.com/nooga/let-go/pull/1173)
 - **[Elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js)** <sub>★ 457</sub>: [fix(music): let API errors from composeDetailed() reach the caller](https://github.com/elevenlabs/elevenlabs-js/pull/514)
-- **[OpenTAKServer](https://github.com/brian7704/OpenTAKServer)** <sub>★ 407</sub>: [Negotiate the locale from language codes, not country codes](https://github.com/brian7704/OpenTAKServer/pull/491)
+- **[OpenTAKServer](https://github.com/brian7704/OpenTAKServer)** <sub>★ 408</sub>: [Negotiate the locale from language codes, not country codes](https://github.com/brian7704/OpenTAKServer/pull/491)
 - **[VoicEra](https://github.com/COSS-India/VoicEra)** <sub>★ 326</sub>: [Release the campaign call slot when dispatch fails before dialling](https://github.com/COSS-India/VoicEra/pull/279)
 - **[Oidc-spa](https://github.com/keycloakify/oidc-spa)** <sub>★ 320</sub>: [toFullyQualifiedUrl: treat a URL as absolute only when it starts with a scheme](https://github.com/keycloakify/oidc-spa/pull/214)
 - **[Deepgram-js-sdk](https://github.com/deepgram/deepgram-js-sdk)** <sub>★ 291</sub>: [fix(transport): implement waitForOpen() for custom transports](https://github.com/deepgram/deepgram-js-sdk/pull/611)
@@ -233,10 +232,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="732 contributions in the last 12 months across 55 active days, most recently on 14 Dec 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="739 contributions in the last 12 months across 56 active days, most recently on 15 Dec 2026.">
 </picture>
 
-<sub>732 contributions in the last 12 months across 55 active days, most recently on 14 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>739 contributions in the last 12 months across 56 active days, most recently on 15 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
