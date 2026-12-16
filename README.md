@@ -44,11 +44,12 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="74 pull requests merged into open-source projects with 1022k stars between them, 81 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="75 pull requests merged into open-source projects with 1024k stars between them, 80 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[Liquidjs](https://github.com/harttle/liquidjs)** <sub>★ 1.9k</sub>: [docs: fix filter and tag examples that don't render as shown](https://github.com/harttle/liquidjs/pull/1041)
 - **[Urql](https://github.com/urql-graphql/urql)** <sub>★ 9k</sub>: [docs: await initializeAuthState in the auth initializer examples](https://github.com/urql-graphql/urql/pull/3949)
 - **[Node-redis](https://github.com/redis/node-redis)** <sub>★ 18k</sub>: [docs(time-series): fix the constant imports in the README](https://github.com/redis/node-redis/pull/3741)
 - **[Oidc-spa](https://github.com/keycloakify/oidc-spa)** <sub>★ 320</sub>: [toFullyQualifiedUrl: treat a URL as absolute only when it starts with a scheme](https://github.com/keycloakify/oidc-spa/pull/214)
@@ -102,7 +103,7 @@ The source is private; the product is live.
 - **[Fun-ASR](https://github.com/QwenAudio/Fun-ASR)** <sub>★ 1.6k</sub>: [fix(client): pick the channel before resampling stereo files](https://github.com/QwenAudio/Fun-ASR/pull/181)
 - **[pymodbus](https://github.com/pymodbus-dev/pymodbus)** <sub>★ 2.8k</sub>: [Add max_connections to the tcp/tls/udp server](https://github.com/pymodbus-dev/pymodbus/pull/3107)
 - **[FluidAudio](https://github.com/FluidInference/FluidAudio)** <sub>★ 3.4k</sub>: [fix(tts/supertonic3): don't split numbers at their commas](https://github.com/FluidInference/FluidAudio/pull/1219)
-- **[Rustpbx](https://github.com/restsend/rustpbx)** <sub>★ 878</sub>: [fix(media): skip the RIFF pad byte after odd-sized WAV chunks](https://github.com/restsend/rustpbx/pull/315)
+- **[Rustpbx](https://github.com/restsend/rustpbx)** <sub>★ 876</sub>: [fix(media): skip the RIFF pad byte after odd-sized WAV chunks](https://github.com/restsend/rustpbx/pull/315)
 - **[Audio.cpp](https://github.com/0xShug0/audio.cpp)** <sub>★ 4.8k</sub>: [text: count characters, not bytes, when wrapping subtitle lines](https://github.com/0xShug0/audio.cpp/pull/1472)
 - **[Edge-tts](https://github.com/rany2/edge-tts)** <sub>★ 13k</sub>: [fix: keep a custom connector open between requests](https://github.com/rany2/edge-tts/pull/532)
 - **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 80k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
@@ -125,7 +126,7 @@ The source is private; the product is live.
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 480</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (81)</summary>
+<summary>In review (80)</summary>
 
 - **[Hello-algo](https://github.com/krahets/hello-algo)** <sub>★ 133k</sub>: [fix: take the XOR hash modulo the prime instead of masking with it](https://github.com/krahets/hello-algo/pull/2057)
 - **[MarkText](https://github.com/marktext/marktext)** <sub>★ 65k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
@@ -181,7 +182,6 @@ The source is private; the product is live.
 - **[Async-openai](https://github.com/64bit/async-openai)** <sub>★ 2k</sub>: [docs: fix path() call in configurable request example](https://github.com/64bit/async-openai/pull/614)
 - **[Medusa](https://github.com/pymedusa/Medusa)** <sub>★ 2k</sub>: [fix(postprocessing): finish moves when the destination refuses timestamps](https://github.com/pymedusa/Medusa/pull/12532)
 - **[Piccolo](https://github.com/piccolo-orm/piccolo)** <sub>★ 2k</sub>: [Detect async callbacks without asyncio.iscoroutinefunction on Python 3.14+](https://github.com/piccolo-orm/piccolo/pull/1464)
-- **[Liquidjs](https://github.com/harttle/liquidjs)** <sub>★ 1.9k</sub>: [docs: fix filter and tag examples that don't render as shown](https://github.com/harttle/liquidjs/pull/1041)
 - **[Typeguard](https://github.com/agronholm/typeguard)** <sub>★ 1.8k</sub>: [Fix two broken examples in the user guide](https://github.com/agronholm/typeguard/pull/665)
 - **[Tslog](https://github.com/fullstack-build/tslog)** <sub>★ 1.8k</sub>: [docs: fix the getContext() examples](https://github.com/fullstack-build/tslog/pull/406)
 - **[HumanizeDuration.js](https://github.com/EvanHahn/HumanizeDuration.js)** <sub>★ 1.7k</sub>: [Fix Spanish humanizer example output in readme](https://github.com/EvanHahn/HumanizeDuration.js/pull/256)
@@ -232,10 +232,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="748 contributions in the last 12 months across 57 active days, most recently on 16 Dec 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="749 contributions in the last 12 months across 57 active days, most recently on 16 Dec 2026.">
 </picture>
 
-<sub>748 contributions in the last 12 months across 57 active days, most recently on 16 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>749 contributions in the last 12 months across 57 active days, most recently on 16 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
