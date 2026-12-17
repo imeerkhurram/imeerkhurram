@@ -44,11 +44,12 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="76 pull requests merged into open-source projects with 1026k stars between them, 79 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="77 pull requests merged into open-source projects with 1073k stars between them, 78 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[Reactive-resume](https://github.com/reactive-resume/reactive-resume)** <sub>★ 47k</sub>: [fix(resume): keep angle brackets in the text of Markdown lists and links](https://github.com/reactive-resume/reactive-resume/pull/4028)
 - **[Async-openai](https://github.com/64bit/async-openai)** <sub>★ 2k</sub>: [docs: fix path() call in configurable request example](https://github.com/64bit/async-openai/pull/614)
 - **[Liquidjs](https://github.com/harttle/liquidjs)** <sub>★ 1.9k</sub>: [docs: fix filter and tag examples that don't render as shown](https://github.com/harttle/liquidjs/pull/1041)
 - **[Urql](https://github.com/urql-graphql/urql)** <sub>★ 9k</sub>: [docs: await initializeAuthState in the auth initializer examples](https://github.com/urql-graphql/urql/pull/3949)
@@ -104,8 +105,8 @@ The source is private; the product is live.
 - **[Fun-ASR](https://github.com/QwenAudio/Fun-ASR)** <sub>★ 1.6k</sub>: [fix(client): pick the channel before resampling stereo files](https://github.com/QwenAudio/Fun-ASR/pull/181)
 - **[pymodbus](https://github.com/pymodbus-dev/pymodbus)** <sub>★ 2.8k</sub>: [Add max_connections to the tcp/tls/udp server](https://github.com/pymodbus-dev/pymodbus/pull/3107)
 - **[FluidAudio](https://github.com/FluidInference/FluidAudio)** <sub>★ 3.4k</sub>: [fix(tts/supertonic3): don't split numbers at their commas](https://github.com/FluidInference/FluidAudio/pull/1219)
-- **[Rustpbx](https://github.com/restsend/rustpbx)** <sub>★ 877</sub>: [fix(media): skip the RIFF pad byte after odd-sized WAV chunks](https://github.com/restsend/rustpbx/pull/315)
-- **[Audio.cpp](https://github.com/0xShug0/audio.cpp)** <sub>★ 4.8k</sub>: [text: count characters, not bytes, when wrapping subtitle lines](https://github.com/0xShug0/audio.cpp/pull/1472)
+- **[Rustpbx](https://github.com/restsend/rustpbx)** <sub>★ 876</sub>: [fix(media): skip the RIFF pad byte after odd-sized WAV chunks](https://github.com/restsend/rustpbx/pull/315)
+- **[Audio.cpp](https://github.com/0xShug0/audio.cpp)** <sub>★ 4.9k</sub>: [text: count characters, not bytes, when wrapping subtitle lines](https://github.com/0xShug0/audio.cpp/pull/1472)
 - **[Edge-tts](https://github.com/rany2/edge-tts)** <sub>★ 13k</sub>: [fix: keep a custom connector open between requests](https://github.com/rany2/edge-tts/pull/532)
 - **[Remotion](https://github.com/remotion-dev/remotion)** <sub>★ 80k</sub>: [`@remotion/studio`: Fix crash in browser render dialog when no video codec can be encoded](https://github.com/remotion-dev/remotion/pull/13662)
 - **[JBang](https://github.com/jbangdev/jbang)** <sub>★ 1.9k</sub>: [fix: stop //SOURCES that point back to a file through .. from recursing forever](https://github.com/jbangdev/jbang/pull/2768)
@@ -127,7 +128,7 @@ The source is private; the product is live.
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 480</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (79)</summary>
+<summary>In review (78)</summary>
 
 - **[Hello-algo](https://github.com/krahets/hello-algo)** <sub>★ 133k</sub>: [fix: take the XOR hash modulo the prime instead of masking with it](https://github.com/krahets/hello-algo/pull/2057)
 - **[MarkText](https://github.com/marktext/marktext)** <sub>★ 65k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
@@ -135,7 +136,6 @@ The source is private; the product is live.
 - **[Jadx](https://github.com/skylot/jadx)** <sub>★ 52k</sub>: [fix(core): keep long type of a constant in shifts and constant arithmetic](https://github.com/skylot/jadx/pull/3114)
 - **[Htmx](https://github.com/bigskysoftware/htmx)** <sub>★ 50k</sub>: [fix: save empty and unchecked form state in hx-history-cache](https://github.com/bigskysoftware/htmx/pull/4246)
 - **[LosslessCut](https://github.com/mifi/lossless-cut)** <sub>★ 47k</sub>: [Include the start and end of the range when detecting scene changes](https://github.com/mifi/lossless-cut/pull/3253)
-- **[Reactive-resume](https://github.com/reactive-resume/reactive-resume)** <sub>★ 47k</sub>: [fix(resume): keep angle brackets in the text of Markdown lists and links](https://github.com/reactive-resume/reactive-resume/pull/4028)
 - **[Swiper](https://github.com/nolimits4web/swiper)** <sub>★ 42k</sub>: [fix(grid): leave hidden slides out of the grid layout](https://github.com/nolimits4web/swiper/pull/8277)
 - **[Shellcheck](https://github.com/koalaman/shellcheck)** <sub>★ 40k</sub>: [fix(SC2183): count printf formats that have a width or precision](https://github.com/koalaman/shellcheck/pull/3652)
 - **[Marked](https://github.com/markedjs/marked)** <sub>★ 37k</sub>: [docs: update the lexer output example](https://github.com/markedjs/marked/pull/4410)
@@ -157,7 +157,7 @@ The source is private; the product is live.
 - **[POCO C++](https://github.com/pocoproject/poco)** <sub>★ 9.5k</sub>: [fix(Util): PropertyFileConfiguration include scan skips continuation lines #5636](https://github.com/pocoproject/poco/pull/5898)
 - **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** <sub>★ 8.7k</sub>: [fix: prune unused components that refer to themselves or to each other](https://github.com/oapi-codegen/oapi-codegen/pull/2701)
 - **[Graphql-yoga](https://github.com/graphql-hive/graphql-yoga)** <sub>★ 8.5k</sub>: [docs: fix broken imports and typos in code examples](https://github.com/graphql-hive/graphql-yoga/pull/4701)
-- **[Mobx-state-tree](https://github.com/mobxjs/mobx-state-tree)** <sub>★ 7.1k</sub>: [docs: fix broken code examples](https://github.com/mobxjs/mobx-state-tree/pull/2328)
+- **[Mobx-state-tree](https://github.com/mobxjs/mobx-state-tree)** <sub>★ 7k</sub>: [docs: fix broken code examples](https://github.com/mobxjs/mobx-state-tree/pull/2328)
 - **[Chrono](https://github.com/wanasit/chrono)** <sub>★ 5.3k</sub>: [docs: fix import and timezone examples in README](https://github.com/wanasit/chrono/pull/710)
 - **[Superjson](https://github.com/ravionhq/superjson)** <sub>★ 5.3k</sub>: [docs: show the real stringify and serialize output in the README](https://github.com/ravionhq/superjson/pull/392)
 - **[Bun](https://github.com/uptrace/bun)** <sub>★ 5k</sub>: [docs: use Migrator.Migrate in the README migrations example](https://github.com/uptrace/bun/pull/1492)
@@ -198,13 +198,13 @@ The source is private; the product is live.
 - **[Toil](https://github.com/DataBiosphere/toil)** <sub>★ 938</sub>: [Fix the WES server's Celery task runner and the GET /runs response](https://github.com/DataBiosphere/toil/pull/5749)
 - **[Pyserde](https://github.com/yukinarit/pyserde)** <sub>★ 855</sub>: [Fix docs examples that fail or show the wrong output](https://github.com/yukinarit/pyserde/pull/884)
 - **[Tldts](https://github.com/remusao/tldts)** <sub>★ 789</sub>: [docs: fix a property name and two wrong results in package READMEs](https://github.com/remusao/tldts/pull/2825)
-- **[Eslint-plugin-regexp](https://github.com/ota-meshi/eslint-plugin-regexp)** <sub>★ 779</sub>: [fix(strict): accept ES2025 modifiers and duplicate named groups without the u or v flag](https://github.com/ota-meshi/eslint-plugin-regexp/pull/1103)
+- **[Eslint-plugin-regexp](https://github.com/ota-meshi/eslint-plugin-regexp)** <sub>★ 778</sub>: [fix(strict): accept ES2025 modifiers and duplicate named groups without the u or v flag](https://github.com/ota-meshi/eslint-plugin-regexp/pull/1103)
 - **[PipelineC](https://github.com/JulianKemmerer/PipelineC)** <sub>★ 757</sub>: [Type the fields of a struct built with _replace() or _make()](https://github.com/JulianKemmerer/PipelineC/pull/449)
 - **[Mapproxy](https://github.com/mapproxy/mapproxy)** <sub>★ 680</sub>: [fix: load zoom level 0 from sqlite and geopackage level caches](https://github.com/mapproxy/mapproxy/pull/1590)
-- **[Yak](https://github.com/galaxuslabs/yak)** <sub>★ 616</sub>: [Keep the class of a nested css when a condition inside it is an empty string](https://github.com/galaxuslabs/yak/pull/855)
-- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 598</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
+- **[Yak](https://github.com/galaxuslabs/yak)** <sub>★ 615</sub>: [Keep the class of a nested css when a condition inside it is an empty string](https://github.com/galaxuslabs/yak/pull/855)
+- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 599</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
 - **[Let-go](https://github.com/nooga/let-go)** <sub>★ 587</sub>: [fix(vm): NaN is unordered against a Ratio or a BigDecimal](https://github.com/nooga/let-go/pull/1173)
-- **[Elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js)** <sub>★ 457</sub>: [fix(music): let API errors from composeDetailed() reach the caller](https://github.com/elevenlabs/elevenlabs-js/pull/514)
+- **[Elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js)** <sub>★ 456</sub>: [fix(music): let API errors from composeDetailed() reach the caller](https://github.com/elevenlabs/elevenlabs-js/pull/514)
 - **[OpenTAKServer](https://github.com/brian7704/OpenTAKServer)** <sub>★ 409</sub>: [Negotiate the locale from language codes, not country codes](https://github.com/brian7704/OpenTAKServer/pull/491)
 - **[VoicEra](https://github.com/COSS-India/VoicEra)** <sub>★ 327</sub>: [Release the campaign call slot when dispatch fails before dialling](https://github.com/COSS-India/VoicEra/pull/279)
 - **[Deepgram-js-sdk](https://github.com/deepgram/deepgram-js-sdk)** <sub>★ 291</sub>: [fix(transport): implement waitForOpen() for custom transports](https://github.com/deepgram/deepgram-js-sdk/pull/611)
@@ -232,10 +232,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="749 contributions in the last 12 months across 57 active days, most recently on 16 Dec 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="751 contributions in the last 12 months across 58 active days, most recently on 17 Dec 2026.">
 </picture>
 
-<sub>749 contributions in the last 12 months across 57 active days, most recently on 16 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>751 contributions in the last 12 months across 58 active days, most recently on 17 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
