@@ -44,7 +44,7 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="77 pull requests merged into open-source projects with 1073k stars between them, 78 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="77 pull requests merged into open-source projects with 1074k stars between them, 78 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
@@ -91,13 +91,13 @@ The source is private; the product is live.
 - **[Ten-vad](https://github.com/TEN-framework/ten-vad)** <sub>★ 2.3k</sub>: [Raise when native VAD processing fails](https://github.com/TEN-framework/ten-vad/pull/98)
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
 - **[POCO C++](https://github.com/pocoproject/poco)** <sub>★ 9.5k</sub>: [fix(Net): Socket::select() rejects closed sockets with poll(); HTTP read() rejects what write() rejects](https://github.com/pocoproject/poco/pull/5789)
-- **[Components-js](https://github.com/livekit/components-js)** <sub>★ 485</sub>: [fix(core): match standard participants by kind](https://github.com/livekit/components-js/pull/1531)
+- **[Components-js](https://github.com/livekit/components-js)** <sub>★ 486</sub>: [fix(core): match standard participants by kind](https://github.com/livekit/components-js/pull/1531)
 - **[Dograh](https://github.com/dograh-hq/dograh)** <sub>★ 6.4k</sub>: [fix(greeting): count Chinese and Japanese words in greeting barge-in](https://github.com/dograh-hq/dograh/pull/1019)
 - **[Pyenv](https://github.com/pyenv/pyenv)** <sub>★ 45k</sub>: [uninstall: reject invalid version names that would match the version dir or its ancestor](https://github.com/pyenv/pyenv/pull/3666)
 - **[bpython](https://github.com/bpython/bpython)** <sub>★ 2.8k</sub>: [Don't crash when printing text the terminal cannot encode](https://github.com/bpython/bpython/pull/1064)
 - **[Bat](https://github.com/sharkdp/bat)** <sub>★ 62k</sub>: [Respect NO_COLOR in --help and the binary content warning](https://github.com/sharkdp/bat/pull/4182)
 - **[Leaflet](https://github.com/Leaflet/Leaflet)** <sub>★ 46k</sub>: [Keep group tooltips in sync with layers added and removed later](https://github.com/Leaflet/Leaflet/pull/10636)
-- **[Localsend](https://github.com/localsend/localsend)** <sub>★ 104k</sub>: [fix(cli): remove the file of an upload that did not complete](https://github.com/localsend/localsend/pull/3801)
+- **[Localsend](https://github.com/localsend/localsend)** <sub>★ 105k</sub>: [fix(cli): remove the file of an upload that did not complete](https://github.com/localsend/localsend/pull/3801)
 - **[V2rayN](https://github.com/2dust/v2rayN)** <sub>★ 123k</sub>: [fix(fmt): read the encryption parameter of VMess share links](https://github.com/2dust/v2rayN/pull/10747)
 - **[Ant Design Pro](https://github.com/ant-design/pro-components)** <sub>★ 4.9k</sub>: [fix(form): don't call transform for empty fields in onValuesChange](https://github.com/ant-design/pro-components/pull/9805)
 - **[Croc](https://github.com/schollz/croc)** <sub>★ 41k</sub>: [fix: name the --zip archive after the folder when sending . or ..](https://github.com/schollz/croc/pull/1480)
@@ -122,7 +122,7 @@ The source is private; the product is live.
 - **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.9k</sub>: [Accept a string as the width of the indent filter](https://github.com/mitsuhiko/minijinja/pull/1044)
 - **[MiniJinja](https://github.com/mitsuhiko/minijinja)** <sub>★ 2.9k</sub>: [Keep ~ unescaped in the urlencode filter](https://github.com/mitsuhiko/minijinja/pull/1043)
 - **[Dozzle](https://github.com/amir20/dozzle)** <sub>★ 15k</sub>: [feat(i18n): add Hindi translation](https://github.com/amir20/dozzle/pull/5751)
-- **[RapidFuzz](https://github.com/rapidfuzz/RapidFuzz)** <sub>★ 4.2k</sub>: [Replace underscores in the pure Python default_process](https://github.com/rapidfuzz/RapidFuzz/pull/521)
+- **[RapidFuzz](https://github.com/rapidfuzz/RapidFuzz)** <sub>★ 4.3k</sub>: [Replace underscores in the pure Python default_process](https://github.com/rapidfuzz/RapidFuzz/pull/521)
 - **[FreshRSS](https://github.com/FreshRSS/FreshRSS)** <sub>★ 17k</sub>: [Add Hindi (hi) translation](https://github.com/FreshRSS/FreshRSS/pull/9645)
 - **[Glances](https://github.com/nicolargo/glances)** <sub>★ 34k</sub>: [fix(mqtt): keep dotted item keys as one topic level](https://github.com/nicolargo/glances/pull/3882)
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 480</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
@@ -201,7 +201,7 @@ The source is private; the product is live.
 - **[Eslint-plugin-regexp](https://github.com/ota-meshi/eslint-plugin-regexp)** <sub>★ 778</sub>: [fix(strict): accept ES2025 modifiers and duplicate named groups without the u or v flag](https://github.com/ota-meshi/eslint-plugin-regexp/pull/1103)
 - **[PipelineC](https://github.com/JulianKemmerer/PipelineC)** <sub>★ 757</sub>: [Type the fields of a struct built with _replace() or _make()](https://github.com/JulianKemmerer/PipelineC/pull/449)
 - **[Mapproxy](https://github.com/mapproxy/mapproxy)** <sub>★ 680</sub>: [fix: load zoom level 0 from sqlite and geopackage level caches](https://github.com/mapproxy/mapproxy/pull/1590)
-- **[Yak](https://github.com/galaxuslabs/yak)** <sub>★ 615</sub>: [Keep the class of a nested css when a condition inside it is an empty string](https://github.com/galaxuslabs/yak/pull/855)
+- **[Yak](https://github.com/galaxuslabs/yak)** <sub>★ 619</sub>: [Keep the class of a nested css when a condition inside it is an empty string](https://github.com/galaxuslabs/yak/pull/855)
 - **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 599</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
 - **[Let-go](https://github.com/nooga/let-go)** <sub>★ 587</sub>: [fix(vm): NaN is unordered against a Ratio or a BigDecimal](https://github.com/nooga/let-go/pull/1173)
 - **[Elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js)** <sub>★ 456</sub>: [fix(music): let API errors from composeDetailed() reach the caller](https://github.com/elevenlabs/elevenlabs-js/pull/514)
