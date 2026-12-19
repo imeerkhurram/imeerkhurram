@@ -44,11 +44,13 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="80 pull requests merged into open-source projects with 1083k stars between them, 75 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="82 pull requests merged into open-source projects with 1089k stars between them, 73 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[Yak](https://github.com/galaxuslabs/yak)** <sub>★ 619</sub>: [Keep the class of a nested css when a condition inside it is an empty string](https://github.com/galaxuslabs/yak/pull/855)
+- **[Huma](https://github.com/danielgtaylor/huma)** <sub>★ 4.6k</sub>: [docs: fix Go examples that don't compile](https://github.com/danielgtaylor/huma/pull/1195)
 - **[OpenTAKServer](https://github.com/brian7704/OpenTAKServer)** <sub>★ 409</sub>: [Negotiate the locale from language codes, not country codes](https://github.com/brian7704/OpenTAKServer/pull/491)
 - **[Mobx-state-tree](https://github.com/mobxjs/mobx-state-tree)** <sub>★ 7k</sub>: [docs: fix broken code examples](https://github.com/mobxjs/mobx-state-tree/pull/2328)
 - **[Ollama-rs](https://github.com/pepperoni21/ollama-rs)** <sub>★ 1.1k</sub>: [Fix two README examples that don't compile](https://github.com/pepperoni21/ollama-rs/pull/426)
@@ -94,7 +96,7 @@ The source is private; the product is live.
 - **[Ten-vad](https://github.com/TEN-framework/ten-vad)** <sub>★ 2.3k</sub>: [Raise when native VAD processing fails](https://github.com/TEN-framework/ten-vad/pull/98)
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
 - **[POCO C++](https://github.com/pocoproject/poco)** <sub>★ 9.5k</sub>: [fix(Net): Socket::select() rejects closed sockets with poll(); HTTP read() rejects what write() rejects](https://github.com/pocoproject/poco/pull/5789)
-- **[Components-js](https://github.com/livekit/components-js)** <sub>★ 486</sub>: [fix(core): match standard participants by kind](https://github.com/livekit/components-js/pull/1531)
+- **[Components-js](https://github.com/livekit/components-js)** <sub>★ 487</sub>: [fix(core): match standard participants by kind](https://github.com/livekit/components-js/pull/1531)
 - **[Dograh](https://github.com/dograh-hq/dograh)** <sub>★ 6.4k</sub>: [fix(greeting): count Chinese and Japanese words in greeting barge-in](https://github.com/dograh-hq/dograh/pull/1019)
 - **[Pyenv](https://github.com/pyenv/pyenv)** <sub>★ 45k</sub>: [uninstall: reject invalid version names that would match the version dir or its ancestor](https://github.com/pyenv/pyenv/pull/3666)
 - **[bpython](https://github.com/bpython/bpython)** <sub>★ 2.8k</sub>: [Don't crash when printing text the terminal cannot encode](https://github.com/bpython/bpython/pull/1064)
@@ -131,7 +133,7 @@ The source is private; the product is live.
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 480</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (75)</summary>
+<summary>In review (73)</summary>
 
 - **[Hello-algo](https://github.com/krahets/hello-algo)** <sub>★ 133k</sub>: [fix: take the XOR hash modulo the prime instead of masking with it](https://github.com/krahets/hello-algo/pull/2057)
 - **[MarkText](https://github.com/marktext/marktext)** <sub>★ 65k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
@@ -164,7 +166,6 @@ The source is private; the product is live.
 - **[Superjson](https://github.com/ravionhq/superjson)** <sub>★ 5.3k</sub>: [docs: show the real stringify and serialize output in the README](https://github.com/ravionhq/superjson/pull/392)
 - **[Bun](https://github.com/uptrace/bun)** <sub>★ 5k</sub>: [docs: use Migrator.Migrate in the README migrations example](https://github.com/uptrace/bun/pull/1492)
 - **[Strawberry](https://github.com/strawberry-graphql/strawberry)** <sub>★ 4.7k</sub>: [Fix import and the aiohttp view on Python 3.16](https://github.com/strawberry-graphql/strawberry/pull/4881)
-- **[Huma](https://github.com/danielgtaylor/huma)** <sub>★ 4.6k</sub>: [docs: fix Go examples that don't compile](https://github.com/danielgtaylor/huma/pull/1195)
 - **[Absinthe](https://github.com/absinthe-graphql/absinthe)** <sub>★ 4.4k</sub>: [fix: format definitions and extensions without fields](https://github.com/absinthe-graphql/absinthe/pull/1520)
 - **[Redis-rs](https://github.com/redis-rs/redis-rs)** <sub>★ 4.3k</sub>: [README: Fix examples that don't compile on version 2](https://github.com/redis-rs/redis-rs/pull/2688)
 - **[Libarchive](https://github.com/libarchive/libarchive)** <sub>★ 3.7k</sub>: [write_disk: clean up the hardlink target before the self-link check](https://github.com/libarchive/libarchive/pull/3995)
@@ -202,8 +203,7 @@ The source is private; the product is live.
 - **[Eslint-plugin-regexp](https://github.com/ota-meshi/eslint-plugin-regexp)** <sub>★ 778</sub>: [fix(strict): accept ES2025 modifiers and duplicate named groups without the u or v flag](https://github.com/ota-meshi/eslint-plugin-regexp/pull/1103)
 - **[PipelineC](https://github.com/JulianKemmerer/PipelineC)** <sub>★ 757</sub>: [Type the fields of a struct built with _replace() or _make()](https://github.com/JulianKemmerer/PipelineC/pull/449)
 - **[Mapproxy](https://github.com/mapproxy/mapproxy)** <sub>★ 680</sub>: [fix: load zoom level 0 from sqlite and geopackage level caches](https://github.com/mapproxy/mapproxy/pull/1590)
-- **[Yak](https://github.com/galaxuslabs/yak)** <sub>★ 619</sub>: [Keep the class of a nested css when a condition inside it is an empty string](https://github.com/galaxuslabs/yak/pull/855)
-- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 601</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
+- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 602</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
 - **[Let-go](https://github.com/nooga/let-go)** <sub>★ 587</sub>: [fix(vm): NaN is unordered against a Ratio or a BigDecimal](https://github.com/nooga/let-go/pull/1173)
 - **[Elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js)** <sub>★ 456</sub>: [fix(music): let API errors from composeDetailed() reach the caller](https://github.com/elevenlabs/elevenlabs-js/pull/514)
 - **[VoicEra](https://github.com/COSS-India/VoicEra)** <sub>★ 327</sub>: [Release the campaign call slot when dispatch fails before dialling](https://github.com/COSS-India/VoicEra/pull/279)
@@ -232,10 +232,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="756 contributions in the last 12 months across 60 active days, most recently on 19 Dec 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="758 contributions in the last 12 months across 60 active days, most recently on 19 Dec 2026.">
 </picture>
 
-<sub>756 contributions in the last 12 months across 60 active days, most recently on 19 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>758 contributions in the last 12 months across 60 active days, most recently on 19 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
