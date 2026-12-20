@@ -51,7 +51,7 @@ The source is private; the product is live.
 
 - **[Yak](https://github.com/galaxuslabs/yak)** <sub>★ 619</sub>: [Keep the class of a nested css when a condition inside it is an empty string](https://github.com/galaxuslabs/yak/pull/855)
 - **[Huma](https://github.com/danielgtaylor/huma)** <sub>★ 4.6k</sub>: [docs: fix Go examples that don't compile](https://github.com/danielgtaylor/huma/pull/1195)
-- **[OpenTAKServer](https://github.com/brian7704/OpenTAKServer)** <sub>★ 409</sub>: [Negotiate the locale from language codes, not country codes](https://github.com/brian7704/OpenTAKServer/pull/491)
+- **[OpenTAKServer](https://github.com/brian7704/OpenTAKServer)** <sub>★ 410</sub>: [Negotiate the locale from language codes, not country codes](https://github.com/brian7704/OpenTAKServer/pull/491)
 - **[Mobx-state-tree](https://github.com/mobxjs/mobx-state-tree)** <sub>★ 7k</sub>: [docs: fix broken code examples](https://github.com/mobxjs/mobx-state-tree/pull/2328)
 - **[Ollama-rs](https://github.com/pepperoni21/ollama-rs)** <sub>★ 1.1k</sub>: [Fix two README examples that don't compile](https://github.com/pepperoni21/ollama-rs/pull/426)
 - **[Reactive-resume](https://github.com/reactive-resume/reactive-resume)** <sub>★ 47k</sub>: [fix(resume): keep angle brackets in the text of Markdown lists and links](https://github.com/reactive-resume/reactive-resume/pull/4028)
@@ -91,7 +91,7 @@ The source is private; the product is live.
 - **[AVA-AI-Voice-Agent-for-Asterisk](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk)** <sub>★ 1.3k</sub>: [fix(tools): accept non-object raw JSON from in-call HTTP tools](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk/pull/1001)
 - **[Minutes](https://github.com/silverstein/minutes)** <sub>★ 1.7k</sub>: [fix(whisper-guard): keep speech before a trailing voice command](https://github.com/silverstein/minutes/pull/1515)
 - **[WhisperLive](https://github.com/collabora/WhisperLive)** <sub>★ 4.4k</sub>: [fix(client): resample RTSP and HLS audio to 16 kHz mono](https://github.com/collabora/WhisperLive/pull/585)
-- **[Crow](https://github.com/CrowCpp/Crow)** <sub>★ 5k</sub>: [keep the completion handler alive while response::end() calls it](https://github.com/CrowCpp/Crow/pull/1318)
+- **[Crow](https://github.com/CrowCpp/Crow)** <sub>★ 5.1k</sub>: [keep the completion handler alive while response::end() calls it](https://github.com/CrowCpp/Crow/pull/1318)
 - **[bpython](https://github.com/bpython/bpython)** <sub>★ 2.8k</sub>: [Don't crash when the current line contains control characters](https://github.com/bpython/bpython/pull/1068)
 - **[Ten-vad](https://github.com/TEN-framework/ten-vad)** <sub>★ 2.3k</sub>: [Raise when native VAD processing fails](https://github.com/TEN-framework/ten-vad/pull/98)
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** <sub>★ 69k</sub>: [feat(i18n): add Urdu (ur) language support](https://github.com/Mintplex-Labs/anything-llm/pull/7367)
@@ -142,7 +142,7 @@ The source is private; the product is live.
 - **[Htmx](https://github.com/bigskysoftware/htmx)** <sub>★ 50k</sub>: [fix: save empty and unchecked form state in hx-history-cache](https://github.com/bigskysoftware/htmx/pull/4246)
 - **[LosslessCut](https://github.com/mifi/lossless-cut)** <sub>★ 47k</sub>: [Include the start and end of the range when detecting scene changes](https://github.com/mifi/lossless-cut/pull/3253)
 - **[Swiper](https://github.com/nolimits4web/swiper)** <sub>★ 42k</sub>: [fix(grid): leave hidden slides out of the grid layout](https://github.com/nolimits4web/swiper/pull/8277)
-- **[Shellcheck](https://github.com/koalaman/shellcheck)** <sub>★ 40k</sub>: [fix(SC2183): count printf formats that have a width or precision](https://github.com/koalaman/shellcheck/pull/3652)
+- **[Shellcheck](https://github.com/koalaman/shellcheck)** <sub>★ 41k</sub>: [fix(SC2183): count printf formats that have a width or precision](https://github.com/koalaman/shellcheck/pull/3652)
 - **[Marked](https://github.com/markedjs/marked)** <sub>★ 37k</sub>: [docs: update the lexer output example](https://github.com/markedjs/marked/pull/4410)
 - **[Typeorm](https://github.com/typeorm/typeorm)** <sub>★ 37k</sub>: [docs: fix data source and logging examples that don't compile](https://github.com/typeorm/typeorm/pull/13180)
 - **[react-spring](https://github.com/pmndrs/react-spring)** <sub>★ 29k</sub>: [fix(three): accept array springs on vector and euler props](https://github.com/pmndrs/react-spring/pull/2688)
@@ -232,10 +232,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="758 contributions in the last 12 months across 60 active days, most recently on 19 Dec 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="759 contributions in the last 12 months across 60 active days, most recently on 19 Dec 2026.">
 </picture>
 
-<sub>758 contributions in the last 12 months across 60 active days, most recently on 19 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>759 contributions in the last 12 months across 60 active days, most recently on 19 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
