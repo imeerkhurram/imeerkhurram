@@ -44,11 +44,13 @@ The source is private; the product is live.
 <!--OSS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img src="assets/oss-light.svg" width="100%" alt="211 pull requests merged into open-source projects with 1590k stars between them, 159 more in review. The full list follows as text.">
+  <img src="assets/oss-light.svg" width="100%" alt="213 pull requests merged into open-source projects with 1592k stars between them, 157 more in review. The full list follows as text.">
 </picture>
 
 **Merged**
 
+- **[Diff_cover](https://github.com/Bachmann1234/diff_cover)** <sub>★ 862</sub>: [Fix LCOV parsing for comments, MC/DC records and branch names with commas](https://github.com/Bachmann1234/diff_cover/pull/676)
+- **[Let-go](https://github.com/nooga/let-go)** <sub>★ 590</sub>: [fix(vm): NaN is unordered against a Ratio or a BigDecimal](https://github.com/nooga/let-go/pull/1173)
 - **[Devtui](https://github.com/skatkov/devtui)** <sub>★ 561</sub>: [fix(yamlfmt): keep all documents of a multi-document file](https://github.com/skatkov/devtui/pull/277)
 - **[SwiftCSV](https://github.com/swiftcsv/SwiftCSV)** <sub>★ 1.1k</sub>: [Guess the delimiter when a quoted header contains a line break](https://github.com/swiftcsv/SwiftCSV/pull/157)
 - **[Negroni](https://github.com/urfave/negroni)** <sub>★ 7.5k</sub>: [fix(recovery): pass http.ErrAbortHandler on to the server](https://github.com/urfave/negroni/pull/294)
@@ -59,7 +61,7 @@ The source is private; the product is live.
 - **[Lancet](https://github.com/duke-git/lancet)** <sub>★ 5.3k</sub>: [fix(package): \[convertor\] keep time.Time values in DeepClone](https://github.com/duke-git/lancet/pull/482)
 - **[Js-joda](https://github.com/js-joda/js-joda)** <sub>★ 1.7k</sub>: [fix(extra): count only whole units in OffsetDate.until with different offsets](https://github.com/js-joda/js-joda/pull/878)
 - **[Organize](https://github.com/tfeldmann/organize)** <sub>★ 3.3k</sub>: [fix: size filter ignores conditions it can't parse](https://github.com/tfeldmann/organize/pull/519)
-- **[Tailfin](https://github.com/felixpy/tailfin)** <sub>★ 679</sub>: [fix(navigation): read coordinates with leading hemispheres](https://github.com/felixpy/tailfin/pull/32)
+- **[Tailfin](https://github.com/felixpy/tailfin)** <sub>★ 682</sub>: [fix(navigation): read coordinates with leading hemispheres](https://github.com/felixpy/tailfin/pull/32)
 - **[Fuse](https://github.com/krisk/Fuse)** <sub>★ 21k</sub>: [docs: fix the Fuse.match example output](https://github.com/krisk/Fuse/pull/882)
 - **[Tmuxai](https://github.com/alvinunreal/tmuxai)** <sub>★ 2k</sub>: [fix: send commands and pasted content as plain text](https://github.com/alvinunreal/tmuxai/pull/302)
 - **[Chroma.js](https://github.com/gka/chroma.js)** <sub>★ 11k</sub>: [docs: fix the deltaE import path in the tree-shaking example](https://github.com/gka/chroma.js/pull/446)
@@ -98,13 +100,13 @@ The source is private; the product is live.
 - **[N42-gateway](https://github.com/n42-gateway/n42-gateway)** <sub>★ 1.2k</sub>: [docs: fix class names and default values that differ from the code](https://github.com/n42-gateway/n42-gateway/pull/1649)
 - **[Hybrids](https://github.com/hybridsjs/hybrids)** <sub>★ 3.2k</sub>: [fix(template): remove previous styles when the template updates](https://github.com/hybridsjs/hybrids/pull/326)
 - **[PyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI)** <sub>★ 8.8k</sub>: [Fix AsyncTeleBot examples in README](https://github.com/eternnoir/pyTelegramBotAPI/pull/2670)
-- **[Beszel](https://github.com/henrygd/beszel)** <sub>★ 28k</sub>: [feat(site): make URLs in container and systemd logs clickable](https://github.com/henrygd/beszel/pull/2949)
+- **[Beszel](https://github.com/henrygd/beszel)** <sub>★ 29k</sub>: [feat(site): make URLs in container and systemd logs clickable](https://github.com/henrygd/beszel/pull/2949)
 - **[Auto-tab-discard](https://github.com/rNeomy/auto-tab-discard)** <sub>★ 1.3k</sub>: [Discard items with no tab left in their scope leave other tabs alone (#311)](https://github.com/rNeomy/auto-tab-discard/pull/489)
 - **[Hello-algo](https://github.com/krahets/hello-algo)** <sub>★ 134k</sub>: [fix: take the XOR hash modulo the prime instead of masking with it](https://github.com/krahets/hello-algo/pull/2057)
 - **[oapi-codegen](https://github.com/oapi-codegen/oapi-codegen)** <sub>★ 8.7k</sub>: [fix: prune unused components that refer to themselves or to each other](https://github.com/oapi-codegen/oapi-codegen/pull/2701)
 - **[TimeTracker](https://github.com/DRYTRIX/TimeTracker)** <sub>★ 661</sub>: [fix(reminders): charge late interest once for each overdue day](https://github.com/DRYTRIX/TimeTracker/pull/1123)
 - **[Freecache](https://github.com/coocood/freecache)** <sub>★ 5.4k</sub>: [fix: read whole arguments in the bundled server](https://github.com/coocood/freecache/pull/158)
-- **[FlyingFox](https://github.com/swhitty/FlyingFox)** <sub>★ 700</sub>: [Send cache headers for files whose path needs percent encoding](https://github.com/swhitty/FlyingFox/pull/312)
+- **[FlyingFox](https://github.com/swhitty/FlyingFox)** <sub>★ 701</sub>: [Send cache headers for files whose path needs percent encoding](https://github.com/swhitty/FlyingFox/pull/312)
 - **[Oidc-spa](https://github.com/keycloakify/oidc-spa)** <sub>★ 321</sub>: [server: fetch the signing keys again after a failed bootstrap](https://github.com/keycloakify/oidc-spa/pull/215)
 - **[Mingo](https://github.com/kofrasa/mingo)** <sub>★ 1k</sub>: [docs: fix README examples that fail on 7.x](https://github.com/kofrasa/mingo/pull/668)
 - **[Rustpbx](https://github.com/restsend/rustpbx)** <sub>★ 882</sub>: [docs(config): fix settings the server rejects or ignores](https://github.com/restsend/rustpbx/pull/360)
@@ -116,7 +118,7 @@ The source is private; the product is live.
 - **[Memoizee](https://github.com/medikoo/memoizee)** <sub>★ 1.8k</sub>: [docs: Use `delete` in the dispose example](https://github.com/medikoo/memoizee/pull/151)
 - **[Django-constance](https://github.com/django-commons/django-constance)** <sub>★ 1.9k</sub>: [Send config_updated without the database key prefix](https://github.com/django-commons/django-constance/pull/688)
 - **[Docx](https://github.com/dolanmiu/docx)** <sub>★ 6k</sub>: [fix: capitalize words that open with a quote or bracket in HTML text](https://github.com/dolanmiu/docx/pull/4013)
-- **[OpenTAKServer](https://github.com/brian7704/OpenTAKServer)** <sub>★ 411</sub>: [Fix the MediaMTX webhook for video streams without settings](https://github.com/brian7704/OpenTAKServer/pull/502)
+- **[OpenTAKServer](https://github.com/brian7704/OpenTAKServer)** <sub>★ 413</sub>: [Fix the MediaMTX webhook for video streams without settings](https://github.com/brian7704/OpenTAKServer/pull/502)
 - **[Inquirer.js](https://github.com/SBoudrias/Inquirer.js)** <sub>★ 22k</sub>: [docs(@inquirer/core): fix the theming examples](https://github.com/SBoudrias/Inquirer.js/pull/2570)
 - **[Throttled](https://github.com/throttled/throttled)** <sub>★ 1.6k</sub>: [Keep the whole address when RemoteAddr is a bare IPv6 address](https://github.com/throttled/throttled/pull/126)
 - **[DjLint](https://github.com/djlint/djLint)** <sub>★ 976</sub>: [fix: give back every level when a line closes several tags](https://github.com/djlint/djLint/pull/3254)
@@ -180,7 +182,7 @@ The source is private; the product is live.
 - **[Cron-parser](https://github.com/harrisiirak/cron-parser)** <sub>★ 1.5k</sub>: [docs: fix hashSeed example output in README](https://github.com/harrisiirak/cron-parser/pull/497)
 - **[Yak](https://github.com/galaxuslabs/yak)** <sub>★ 620</sub>: [Keep the class of a nested css when a condition inside it is an empty string](https://github.com/galaxuslabs/yak/pull/855)
 - **[Huma](https://github.com/danielgtaylor/huma)** <sub>★ 4.6k</sub>: [docs: fix Go examples that don't compile](https://github.com/danielgtaylor/huma/pull/1195)
-- **[OpenTAKServer](https://github.com/brian7704/OpenTAKServer)** <sub>★ 411</sub>: [Negotiate the locale from language codes, not country codes](https://github.com/brian7704/OpenTAKServer/pull/491)
+- **[OpenTAKServer](https://github.com/brian7704/OpenTAKServer)** <sub>★ 413</sub>: [Negotiate the locale from language codes, not country codes](https://github.com/brian7704/OpenTAKServer/pull/491)
 - **[Mobx-state-tree](https://github.com/mobxjs/mobx-state-tree)** <sub>★ 7k</sub>: [docs: fix broken code examples](https://github.com/mobxjs/mobx-state-tree/pull/2328)
 - **[Ollama-rs](https://github.com/pepperoni21/ollama-rs)** <sub>★ 1.1k</sub>: [Fix two README examples that don't compile](https://github.com/pepperoni21/ollama-rs/pull/426)
 - **[Reactive-resume](https://github.com/reactive-resume/reactive-resume)** <sub>★ 47k</sub>: [fix(resume): keep angle brackets in the text of Markdown lists and links](https://github.com/reactive-resume/reactive-resume/pull/4028)
@@ -235,7 +237,7 @@ The source is private; the product is live.
 - **[V2rayN](https://github.com/2dust/v2rayN)** <sub>★ 124k</sub>: [fix(fmt): read the encryption parameter of VMess share links](https://github.com/2dust/v2rayN/pull/10747)
 - **[Ant Design Pro](https://github.com/ant-design/pro-components)** <sub>★ 4.9k</sub>: [fix(form): don't call transform for empty fields in onValuesChange](https://github.com/ant-design/pro-components/pull/9805)
 - **[Croc](https://github.com/schollz/croc)** <sub>★ 41k</sub>: [fix: name the --zip archive after the folder when sending . or ..](https://github.com/schollz/croc/pull/1480)
-- **[FunASR](https://github.com/modelscope/FunASR)** <sub>★ 21k</sub>: [fix(client): pick the channel before resampling stereo files](https://github.com/modelscope/FunASR/pull/4001)
+- **[FunASR](https://github.com/modelscope/FunASR)** <sub>★ 22k</sub>: [fix(client): pick the channel before resampling stereo files](https://github.com/modelscope/FunASR/pull/4001)
 - **[Fun-ASR](https://github.com/QwenAudio/Fun-ASR)** <sub>★ 1.6k</sub>: [fix(client): pick the channel before resampling stereo files](https://github.com/QwenAudio/Fun-ASR/pull/181)
 - **[pymodbus](https://github.com/pymodbus-dev/pymodbus)** <sub>★ 2.8k</sub>: [Add max_connections to the tcp/tls/udp server](https://github.com/pymodbus-dev/pymodbus/pull/3107)
 - **[FluidAudio](https://github.com/FluidInference/FluidAudio)** <sub>★ 3.5k</sub>: [fix(tts/supertonic3): don't split numbers at their commas](https://github.com/FluidInference/FluidAudio/pull/1219)
@@ -262,7 +264,7 @@ The source is private; the product is live.
 - **[Obsidian](https://github.com/obsidianmd/obsidian-translations)** <sub>★ 481</sub>: [Complete Urdu (اردو) translation](https://github.com/obsidianmd/obsidian-translations/pull/1382)
 
 <details>
-<summary>In review (159)</summary>
+<summary>In review (157)</summary>
 
 - **[MarkText](https://github.com/marktext/marktext)** <sub>★ 65k</sub>: [fix: #6150 show the export TOC option note in the small note style](https://github.com/marktext/marktext/pull/6152)
 - **[Socket.io](https://github.com/socketio/socket.io)** <sub>★ 63k</sub>: [fix(adapter): do not retain unused namespaces with connection state recovery](https://github.com/socketio/socket.io/pull/5653)
@@ -338,8 +340,8 @@ The source is private; the product is live.
 - **[Mcp-gsc](https://github.com/AminForou/mcp-gsc)** <sub>★ 2.5k</sub>: [fix: find a complete traffic loss in diagnose_traffic_drop](https://github.com/AminForou/mcp-gsc/pull/87)
 - **[Mp4box.js](https://github.com/gpac/mp4box.js)** <sub>★ 2.5k</sub>: [fix: seek to the last sample when the time falls within it](https://github.com/gpac/mp4box.js/pull/618)
 - **[Calcure](https://github.com/anufrievroman/calcure)** <sub>★ 2.4k</sub>: [Fix due dates of ICS tasks in UTC and with the Persian calendar](https://github.com/anufrievroman/calcure/pull/181)
-- **[Tabled](https://github.com/zhiburt/tabled)** <sub>★ 2.4k</sub>: [Fix README examples that fail on tabled 0.22.0](https://github.com/zhiburt/tabled/pull/605)
 - **[Obsidian-weread-plugin](https://github.com/zhaohongxuan/obsidian-weread-plugin)** <sub>★ 2.4k</sub>: [fix(daily-notes): keep the end marker and the text after it when the markers are adjacent](https://github.com/zhaohongxuan/obsidian-weread-plugin/pull/539)
+- **[Tabled](https://github.com/zhiburt/tabled)** <sub>★ 2.4k</sub>: [Fix README examples that fail on tabled 0.22.0](https://github.com/zhiburt/tabled/pull/605)
 - **[User-event](https://github.com/testing-library/user-event)** <sub>★ 2.3k</sub>: [fix: treat radios of different forms as separate groups on Tab](https://github.com/testing-library/user-event/pull/1382)
 - **[Hucre](https://github.com/productdevbook/hucre)** <sub>★ 2.3k</sub>: [fix(format): pick a conditional section by its condition, not the sign](https://github.com/productdevbook/hucre/pull/706)
 - **[Termusic](https://github.com/tramhao/termusic)** <sub>★ 2.3k</sub>: [fix(lib::playlist): resolve references like "&amp;" in xspf and asx files](https://github.com/tramhao/termusic/pull/841)
@@ -386,9 +388,8 @@ The source is private; the product is live.
 - **[Roaring-rs](https://github.com/RoaringBitmap/roaring-rs)** <sub>★ 981</sub>: [Refuse smaller values in RoaringTreemap::try_push](https://github.com/RoaringBitmap/roaring-rs/pull/416)
 - **[Streamlit-extras](https://github.com/arnaudmiribel/streamlit-extras)** <sub>★ 971</sub>: [fix(dataframe_explorer): keep the rows of the last day in date filters](https://github.com/arnaudmiribel/streamlit-extras/pull/440)
 - **[Toil](https://github.com/DataBiosphere/toil)** <sub>★ 938</sub>: [Fix the WES server's Celery task runner and the GET /runs response](https://github.com/DataBiosphere/toil/pull/5749)
-- **[Mwparserfromhell](https://github.com/earwig/mwparserfromhell)** <sub>★ 910</sub>: [Fix Template.add renumbering unnamed parameters after the new one](https://github.com/earwig/mwparserfromhell/pull/385)
+- **[Mwparserfromhell](https://github.com/earwig/mwparserfromhell)** <sub>★ 909</sub>: [Fix Template.add renumbering unnamed parameters after the new one](https://github.com/earwig/mwparserfromhell/pull/385)
 - **[NFCPassportReader](https://github.com/AndyQ/NFCPassportReader)** <sub>★ 870</sub>: [DG11: parse BCD encoded date of birth](https://github.com/AndyQ/NFCPassportReader/pull/291)
-- **[Diff_cover](https://github.com/Bachmann1234/diff_cover)** <sub>★ 862</sub>: [Fix LCOV parsing for comments, MC/DC records and branch names with commas](https://github.com/Bachmann1234/diff_cover/pull/676)
 - **[Pyserde](https://github.com/yukinarit/pyserde)** <sub>★ 857</sub>: [Fix docs examples that fail or show the wrong output](https://github.com/yukinarit/pyserde/pull/884)
 - **[Epitran](https://github.com/dmort27/epitran)** <sub>★ 847</sub>: [fix: strip composed accents in word_to_tuples](https://github.com/dmort27/epitran/pull/280)
 - **[Svg2pdf.js](https://github.com/yWorks/svg2pdf.js)** <sub>★ 842</sub>: [Fix rotate around a point after scale, skew or rotate](https://github.com/yWorks/svg2pdf.js/pull/405)
@@ -399,11 +400,11 @@ The source is private; the product is live.
 - **[Eslint-plugin-regexp](https://github.com/ota-meshi/eslint-plugin-regexp)** <sub>★ 779</sub>: [fix(strict): accept ES2025 modifiers and duplicate named groups without the u or v flag](https://github.com/ota-meshi/eslint-plugin-regexp/pull/1103)
 - **[Ilab-conjure](https://github.com/kadevin/ilab-conjure)** <sub>★ 754</sub>: [fix: expand prompt snippets whose tag contains punctuation](https://github.com/kadevin/ilab-conjure/pull/64)
 - **[Layout](https://github.com/nadavrot/layout)** <sub>★ 741</sub>: [Start each edge of a chain at the port of its own node](https://github.com/nadavrot/layout/pull/57)
-- **[Oc](https://github.com/only-cli/oc)** <sub>★ 716</sub>: [Print the block read was asked for, and the match find found](https://github.com/only-cli/oc/pull/150)
+- **[Oc](https://github.com/only-cli/oc)** <sub>★ 717</sub>: [Print the block read was asked for, and the match find found](https://github.com/only-cli/oc/pull/150)
 - **[Go-diskfs](https://github.com/diskfs/go-diskfs)** <sub>★ 710</sub>: [fat, iso9660: open files named like their directory](https://github.com/diskfs/go-diskfs/pull/478)
 - **[Google-docs-mcp](https://github.com/a-bonus/google-docs-mcp)** <sub>★ 697</sub>: [fix(docs): keep spaces and pipes in table cells when reading as markdown](https://github.com/a-bonus/google-docs-mcp/pull/174)
 - **[NMEA2000](https://github.com/ttlappalainen/NMEA2000)** <sub>★ 692</sub>: [Move the index after GetBuf has copied data](https://github.com/ttlappalainen/NMEA2000/pull/506)
-- **[Impit](https://github.com/apify/impit)** <sub>★ 688</sub>: [fix: decode pages with a UTF-16 `meta` charset as UTF-8](https://github.com/apify/impit/pull/680)
+- **[Impit](https://github.com/apify/impit)** <sub>★ 689</sub>: [fix: decode pages with a UTF-16 `meta` charset as UTF-8](https://github.com/apify/impit/pull/680)
 - **[Uncertainties](https://github.com/lmfit/uncertainties)** <sub>★ 685</sub>: [Apply factored exponents to the shorthand notation in ufloat_fromstr](https://github.com/lmfit/uncertainties/pull/387)
 - **[Mapproxy](https://github.com/mapproxy/mapproxy)** <sub>★ 681</sub>: [fix: load zoom level 0 from sqlite and geopackage level caches](https://github.com/mapproxy/mapproxy/pull/1590)
 - **[Blacken-docs](https://github.com/adamchainz/blacken-docs)** <sub>★ 680</sub>: [Respect off comments after reformatting an earlier block](https://github.com/adamchainz/blacken-docs/pull/463)
@@ -413,9 +414,8 @@ The source is private; the product is live.
 - **[Anki-mcp-server](https://github.com/ankimcp/anki-mcp-server)** <sub>★ 632</sub>: [fix: keep list items, lines and table cells apart in card text](https://github.com/ankimcp/anki-mcp-server/pull/86)
 - **[Psa_car_controller](https://github.com/flobz/psa_car_controller)** <sub>★ 627</sub>: [fix: use the DC price only for DC charges](https://github.com/flobz/psa_car_controller/pull/1330)
 - **[Yak](https://github.com/galaxuslabs/yak)** <sub>★ 620</sub>: [Report a nested :hover without & in the css-nesting-operator lint rule](https://github.com/galaxuslabs/yak/pull/865)
-- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 616</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
+- **[Agentring](https://github.com/mutonby/agentring)** <sub>★ 617</sub>: [daemon: keep reconnecting when the relay drops the WebSocket handshake](https://github.com/mutonby/agentring/pull/56)
 - **[Mirrorbits](https://github.com/videolabs/mirrorbits)** <sub>★ 600</sub>: [Escape file names in the URLs of mirrors](https://github.com/videolabs/mirrorbits/pull/242)
-- **[Let-go](https://github.com/nooga/let-go)** <sub>★ 590</sub>: [fix(vm): NaN is unordered against a Ratio or a BigDecimal](https://github.com/nooga/let-go/pull/1173)
 - **[Image-to-Pixel](https://github.com/Tezumie/Image-to-Pixel)** <sub>★ 589</sub>: [fix(palette): read every colour of a line](https://github.com/Tezumie/Image-to-Pixel/pull/8)
 - **[Nylon](https://github.com/encodeous/nylon)** <sub>★ 547</sub>: [fix(prefix_health): withdraw ping prefixes with a metric override when the ping fails](https://github.com/encodeous/nylon/pull/189)
 - **[Xcsift](https://github.com/ldomaradzki/xcsift)** <sub>★ 537</sub>: [fix: report fatal errors from clang](https://github.com/ldomaradzki/xcsift/pull/118)
@@ -447,10 +447,10 @@ The source is private; the product is live.
 <!--ACTIVITY:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="1,135 contributions in the last 12 months across 69 active days, most recently on 28 Dec 2026.">
+  <img src="assets/activity-light.svg" width="100%" alt="1,141 contributions in the last 12 months across 70 active days, most recently on 29 Dec 2026.">
 </picture>
 
-<sub>1,135 contributions in the last 12 months across 69 active days, most recently on 28 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
+<sub>1,141 contributions in the last 12 months across 70 active days, most recently on 29 Dec 2026. Refreshed twice a day by <a href=".github/workflows/activity.yml">a GitHub Action</a> from my contribution calendar.</sub>
 <!--ACTIVITY:END-->
 
 ## What I work with
